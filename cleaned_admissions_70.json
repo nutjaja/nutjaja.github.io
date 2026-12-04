@@ -1,5 +1,6 @@
 [
   {
+    "id": 1,
     "id_card": "1539901137571",
     "prefix": "นางสาว",
     "firstname": "ณัฐชา",
@@ -16,10 +17,10 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 1
+    "anomaly_detail": ""
   },
   {
+    "id": 2,
     "id_card": "1102200328238",
     "prefix": "นางสาว",
     "firstname": "นรินทิพย์",
@@ -36,10 +37,10 @@
     "phone_guardian": "0829340821",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 2
+    "anomaly_detail": ""
   },
   {
+    "id": 3,
     "id_card": "1539300033992",
     "prefix": "นางสาว",
     "firstname": "ปาลิตา",
@@ -56,10 +57,10 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 3
+    "anomaly_detail": ""
   },
   {
+    "id": 4,
     "id_card": "1539901123431",
     "prefix": "นางสาว",
     "firstname": "อุดมลักษ์",
@@ -76,10 +77,30 @@
     "phone_guardian": "0828820425",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 4
+    "anomaly_detail": ""
   },
   {
+    "id": 5,
+    "id_card": "1539300035294",
+    "prefix": "เด็กหญิง",
+    "firstname": "ชนิภา",
+    "lastname": "จันทร์เผิบ",
+    "fullname": "ชนิภา จันทร์เผิบ",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "การตลาด",
+    "major_detail": "การตลาด (ระบบปกติ/ทวิภาคี)",
+    "gpa": 2.69,
+    "school_original": "ท่าปลาประชาอุทิศ",
+    "school_standardized": "โรงเรียนท่าปลาประชาอุทิศ",
+    "phone_student": "",
+    "phone_guardian": "",
+    "source": "00-รวม-file70",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 6,
     "id_card": "1539901103120",
     "prefix": "นางสาว",
     "firstname": "ญาณิศา",
@@ -88,7 +109,7 @@
     "gender": "หญิง",
     "level": "ปวช.",
     "major": "การตลาด",
-    "major_detail": "การตลาด ระบบปกติ/ทวิภาคี (ปวช. / ปวส.)",
+    "major_detail": "ปวช. การตลาด (ระบบปกติ/ทวิภาคี)",
     "gpa": 3.61,
     "school_original": "ชุมชนเมืองปากฝาง",
     "school_standardized": "โรงเรียนชุมชนเมืองปากฝาง",
@@ -96,10 +117,10 @@
     "phone_guardian": "0963940988",
     "source": "ทั้ง 2 ไฟล์",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 5
+    "anomaly_detail": ""
   },
   {
+    "id": 7,
     "id_card": "1539901139370",
     "prefix": "นางสาว",
     "firstname": "ณัฏฐนิชา",
@@ -112,34 +133,14 @@
     "gpa": 3.07,
     "school_original": "เตรียมอุดมศึกษาน้อมเกล้า อุตรดิตถ์",
     "school_standardized": "โรงเรียนเตรียมอุดมศึกษาน้อมเกล้า อุตรดิตถ์",
-    "phone_student": "",
-    "phone_guardian": "",
-    "source": "00-รวม-file70",
-    "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 6
-  },
-  {
-    "id_card": "1539901139370",
-    "prefix": "นางสาว",
-    "firstname": "ด.ญ.ณัฎฐนิชา",
-    "lastname": "คิดการ",
-    "fullname": "ด.ญ.ณัฎฐนิชา คิดการ",
-    "gender": "หญิง",
-    "level": "ปวช.",
-    "major": "การตลาด",
-    "major_detail": "การตลาด ระบบปกติ/ทวิภาคี (ปวช. / ปวส.)",
-    "gpa": 3.07,
-    "school_original": "โรงเรียนเตรียมอุดมศึกษาน้อมเกล้า อุตรดิตถ์",
-    "school_standardized": "โรงเรียนเตรียมอุดมศึกษาน้อมเกล้า อุตรดิตถ์",
     "phone_student": "0614291186",
     "phone_guardian": "0935137643",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "ทั้ง 2 ไฟล์",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 7
+    "anomaly_detail": ""
   },
   {
+    "id": 8,
     "id_card": "1869900805764",
     "prefix": "นางสาว",
     "firstname": "ธัญวรัตม์",
@@ -156,10 +157,10 @@
     "phone_guardian": "0629748182",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 8
+    "anomaly_detail": ""
   },
   {
+    "id": 9,
     "id_card": "1539901117163",
     "prefix": "นางสาว",
     "firstname": "นภัสนันท์",
@@ -176,10 +177,30 @@
     "phone_guardian": "0971494521",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 9
+    "anomaly_detail": ""
   },
   {
+    "id": 10,
+    "id_card": "1530701166545",
+    "prefix": "นางสาว",
+    "firstname": "นริศร",
+    "lastname": "คำนุช",
+    "fullname": "นริศร คำนุช",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "การตลาด",
+    "major_detail": "ปวช. การตลาด   (ระบบปกติ)",
+    "gpa": 3.85,
+    "school_original": "บ้านนาอิซาง",
+    "school_standardized": "โรงเรียนบ้านนาอิซาง",
+    "phone_student": "",
+    "phone_guardian": "",
+    "source": "00-รวม-file70",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 11,
     "id_card": "1539901122221",
     "prefix": "นาย",
     "firstname": "ปฐมพร",
@@ -196,10 +217,70 @@
     "phone_guardian": "0962873863",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 10
+    "anomaly_detail": ""
   },
   {
+    "id": 12,
+    "id_card": "1509966889616",
+    "prefix": "เด็กหญิง",
+    "firstname": "ปริชญา",
+    "lastname": "วรรัชตานนท์",
+    "fullname": "ปริชญา วรรัชตานนท์",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "การตลาด",
+    "major_detail": "การตลาด (ระบบปกติ/ทวิภาคี)",
+    "gpa": 2.77,
+    "school_original": "ท่าปลาประชาอุทิศ",
+    "school_standardized": "โรงเรียนท่าปลาประชาอุทิศ",
+    "phone_student": "",
+    "phone_guardian": "",
+    "source": "00-รวม-file70",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 13,
+    "id_card": "1539300034433",
+    "prefix": "นางสาว",
+    "firstname": "มาริษา",
+    "lastname": "ศุชัยเจริญ",
+    "fullname": "มาริษา ศุชัยเจริญ",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "การตลาด",
+    "major_detail": "การตลาด (ระบบปกติ/ทวิภาคี)",
+    "gpa": 3.08,
+    "school_original": "ท่าปลาประชาอุทิศ",
+    "school_standardized": "โรงเรียนท่าปลาประชาอุทิศ",
+    "phone_student": "",
+    "phone_guardian": "",
+    "source": "00-รวม-file70",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 14,
+    "id_card": "1539901135927",
+    "prefix": "นาย",
+    "firstname": "วุฒิพงษ์",
+    "lastname": "ดีบาง",
+    "fullname": "วุฒิพงษ์ ดีบาง",
+    "gender": "ชาย",
+    "level": "ปวช.",
+    "major": "การตลาด",
+    "major_detail": "การตลาด ระบบปกติ/ทวิภาคี (ปวช. / ปวส.)",
+    "gpa": 3.7,
+    "school_original": "บ้านบ่อเบี้ย",
+    "school_standardized": "โรงเรียนบ้านบ่อเบี้ย",
+    "phone_student": "0644179378",
+    "phone_guardian": "0612641629",
+    "source": "แบบแจ้งความประสงค์ฯ",
+    "has_anomaly": true,
+    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ระบบคัดเลือกข้อมูลที่ส่งครั้งล่าสุดเมื่อ 3/12/2026, 10:13:56)"
+  },
+  {
+    "id": 15,
     "id_card": "1139900702899",
     "prefix": "นางสาว",
     "firstname": "สุธาดา",
@@ -216,10 +297,10 @@
     "phone_guardian": "0924026862",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 11
+    "anomaly_detail": ""
   },
   {
+    "id": 16,
     "id_card": "1539901110479",
     "prefix": "นาย",
     "firstname": "สุรเชษฐ",
@@ -228,7 +309,7 @@
     "gender": "ชาย",
     "level": "ปวช.",
     "major": "การตลาด",
-    "major_detail": "การตลาด ระบบปกติ/ทวิภาคี (ปวช. / ปวส.)",
+    "major_detail": "การตลาด (ระบบปกติ/ทวิภาคี)",
     "gpa": 3.43,
     "school_original": "อนุบาลท่าปลา(ชุมชนร่วมจิต)",
     "school_standardized": "โรงเรียนอนุบาลท่าปลา (ชุมชนร่วมจิต)",
@@ -236,10 +317,10 @@
     "phone_guardian": "0906860322",
     "source": "ทั้ง 2 ไฟล์",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 12
+    "anomaly_detail": ""
   },
   {
+    "id": 17,
     "id_card": "1539901137920",
     "prefix": "นางสาว",
     "firstname": "สุวภา",
@@ -256,10 +337,10 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 13
+    "anomaly_detail": ""
   },
   {
+    "id": 18,
     "id_card": "1539901143261",
     "prefix": "นางสาว",
     "firstname": "อริสรา",
@@ -268,7 +349,7 @@
     "gender": "หญิง",
     "level": "ปวช.",
     "major": "การตลาด",
-    "major_detail": "การตลาด ระบบปกติ/ทวิภาคี (ปวช. / ปวส.)",
+    "major_detail": "การตลาด (ระบบปกติ/ทวิภาคี)",
     "gpa": 3.15,
     "school_original": "เตรียมอุดมศึกษาน้อมเกล้า อุตรดิตถ์",
     "school_standardized": "โรงเรียนเตรียมอุดมศึกษาน้อมเกล้า อุตรดิตถ์",
@@ -276,10 +357,10 @@
     "phone_guardian": "0979284722",
     "source": "ทั้ง 2 ไฟล์",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 14
+    "anomaly_detail": ""
   },
   {
+    "id": 19,
     "id_card": "1539901108831",
     "prefix": "นางสาว",
     "firstname": "แพรวา",
@@ -296,10 +377,10 @@
     "phone_guardian": "0622719972",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 15
+    "anomaly_detail": ""
   },
   {
+    "id": 20,
     "id_card": "1539901144896",
     "prefix": "นาย",
     "firstname": "ณัฎฐวี",
@@ -308,7 +389,7 @@
     "gender": "ชาย",
     "level": "ปวช.",
     "major": "การท่องเที่ยว",
-    "major_detail": "การท่องเที่ยว (ปวช. / ปวส.)",
+    "major_detail": "ปวช. การท่องเที่ยว",
     "gpa": 3.66,
     "school_original": "ชุมชนเมืองปากฝาง",
     "school_standardized": "โรงเรียนชุมชนเมืองปากฝาง",
@@ -316,10 +397,10 @@
     "phone_guardian": "0886124392",
     "source": "ทั้ง 2 ไฟล์",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 16
+    "anomaly_detail": ""
   },
   {
+    "id": 21,
     "id_card": "1539901132430",
     "prefix": "นางสาว",
     "firstname": "สุชาวดี",
@@ -328,7 +409,7 @@
     "gender": "หญิง",
     "level": "ปวช.",
     "major": "การท่องเที่ยว",
-    "major_detail": "การท่องเที่ยว (ปวช. / ปวส.)",
+    "major_detail": "ปวช. การท่องเที่ยว",
     "gpa": 3.94,
     "school_original": "ชุมชนเมืองปากฝาง",
     "school_standardized": "โรงเรียนชุมชนเมืองปากฝาง",
@@ -336,10 +417,30 @@
     "phone_guardian": "06446869770",
     "source": "ทั้ง 2 ไฟล์",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 17
+    "anomaly_detail": ""
   },
   {
+    "id": 22,
+    "id_card": "1539901132294",
+    "prefix": "นางสาว",
+    "firstname": "กนกวรรณ",
+    "lastname": "ศรีเรือง",
+    "fullname": "กนกวรรณ ศรีเรือง",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "การบัญชี",
+    "major_detail": "การบัญชี",
+    "gpa": 3.3,
+    "school_original": "บ้านวังปรากฏ (ประชานุกูล)",
+    "school_standardized": "โรงเรียนบ้านวังปรากฏ (ประชานุกูล)",
+    "phone_student": "",
+    "phone_guardian": "",
+    "source": "00-รวม-file70",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 23,
     "id_card": "1530701166987",
     "prefix": "นางสาว",
     "firstname": "กนกวรรณ",
@@ -356,10 +457,30 @@
     "phone_guardian": "0908008185",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": true,
-    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ระบบคัดเลือกข้อมูลที่ส่งครั้งล่าสุดเมื่อ 9/11/2026, 17:14:40)",
-    "id": 18
+    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ระบบคัดเลือกข้อมูลที่ส่งครั้งล่าสุดเมื่อ 9/11/2026, 17:14:40)"
   },
   {
+    "id": 24,
+    "id_card": "1533901128335",
+    "prefix": "นางสาว",
+    "firstname": "กมลพรรณ",
+    "lastname": "คงสิริ",
+    "fullname": "กมลพรรณ คงสิริ",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "การบัญชี",
+    "major_detail": "การบัญชี",
+    "gpa": 3.08,
+    "school_original": "อุตรดิตถ์ดรุณี",
+    "school_standardized": "โรงเรียนอุตรดิตถ์ดรุณี",
+    "phone_student": "",
+    "phone_guardian": "",
+    "source": "00-รวม-file70",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 25,
     "id_card": "1479900956073",
     "prefix": "นางสาว",
     "firstname": "กัญญาพัชร",
@@ -376,10 +497,30 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 19
+    "anomaly_detail": ""
   },
   {
+    "id": 26,
+    "id_card": "1100401568625",
+    "prefix": "นางสาว",
+    "firstname": "กัญญารัตน์",
+    "lastname": "เพ็งเปลี่ยน",
+    "fullname": "กัญญารัตน์ เพ็งเปลี่ยน",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "การบัญชี",
+    "major_detail": "การบัญชี (ปวช. / ปวส.)",
+    "gpa": 3.62,
+    "school_original": "พิชัย",
+    "school_standardized": "โรงเรียนพิชัย",
+    "phone_student": "0938805775",
+    "phone_guardian": "0642751507",
+    "source": "แบบแจ้งความประสงค์ฯ",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 27,
     "id_card": "1539300035057",
     "prefix": "นางสาว",
     "firstname": "กานต์พิชชา",
@@ -396,10 +537,30 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 20
+    "anomaly_detail": ""
   },
   {
+    "id": 28,
+    "id_card": "1539901143547",
+    "prefix": "นางสาว",
+    "firstname": "ขวัญฤดี",
+    "lastname": "รักสัญชาติ",
+    "fullname": "ขวัญฤดี รักสัญชาติ",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "การบัญชี",
+    "major_detail": "การบัญชี",
+    "gpa": 3.44,
+    "school_original": "อุตรดิตถ์ดรุณี",
+    "school_standardized": "โรงเรียนอุตรดิตถ์ดรุณี",
+    "phone_student": "",
+    "phone_guardian": "",
+    "source": "00-รวม-file70",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 29,
     "id_card": "1101000369878",
     "prefix": "นางสาว",
     "firstname": "จิรัญญา",
@@ -408,7 +569,7 @@
     "gender": "หญิง",
     "level": "ปวช.",
     "major": "การบัญชี",
-    "major_detail": "การบัญชี (ปวช. / ปวส.)",
+    "major_detail": "การบัญชี",
     "gpa": 3.9,
     "school_original": "อนุบาลท่าปลา(ชุมชนร่วมจิต)",
     "school_standardized": "โรงเรียนอนุบาลท่าปลา (ชุมชนร่วมจิต)",
@@ -416,10 +577,10 @@
     "phone_guardian": "0870698847",
     "source": "ทั้ง 2 ไฟล์",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 21
+    "anomaly_detail": ""
   },
   {
+    "id": 30,
     "id_card": "1539901124542",
     "prefix": "นางสาว",
     "firstname": "ชณิสรา",
@@ -428,7 +589,7 @@
     "gender": "หญิง",
     "level": "ปวช.",
     "major": "การบัญชี",
-    "major_detail": "การบัญชี (ปวช. / ปวส.)",
+    "major_detail": "ปวช. การบัญชี",
     "gpa": 3.95,
     "school_original": "ชุมชนเมืองปากฝาง",
     "school_standardized": "โรงเรียนชุมชนเมืองปากฝาง",
@@ -436,10 +597,10 @@
     "phone_guardian": "0850871289",
     "source": "ทั้ง 2 ไฟล์",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 22
+    "anomaly_detail": ""
   },
   {
+    "id": 31,
     "id_card": "1539300035251",
     "prefix": "นางสาว",
     "firstname": "ชนิภรณ์",
@@ -456,10 +617,30 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 23
+    "anomaly_detail": ""
   },
   {
+    "id": 32,
+    "id_card": "1539901143199",
+    "prefix": "เด็กหญิง",
+    "firstname": "ชบาทิพย์",
+    "lastname": "แซ่จ่อง",
+    "fullname": "ชบาทิพย์ แซ่จ่อง",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "การบัญชี",
+    "major_detail": "การบัญชี",
+    "gpa": 3.78,
+    "school_original": "บ้านโคนพิทยา",
+    "school_standardized": "โรงเรียนบ้านโคนพิทยา",
+    "phone_student": "",
+    "phone_guardian": "",
+    "source": "00-รวม-file70",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 33,
     "id_card": "1539901122825",
     "prefix": "นางสาว",
     "firstname": "ฐิดาภา",
@@ -476,10 +657,30 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 24
+    "anomaly_detail": ""
   },
   {
+    "id": 34,
+    "id_card": "1539901124887",
+    "prefix": "นางสาว",
+    "firstname": "นันทกา",
+    "lastname": "เหล็กมั่น",
+    "fullname": "นันทกา เหล็กมั่น",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "การบัญชี",
+    "major_detail": "การบัญชี",
+    "gpa": 3.55,
+    "school_original": "อุตรดิตถ์ดรุณี",
+    "school_standardized": "โรงเรียนอุตรดิตถ์ดรุณี",
+    "phone_student": "",
+    "phone_guardian": "",
+    "source": "00-รวม-file70",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 35,
     "id_card": "1539300034492",
     "prefix": "นางสาว",
     "firstname": "นันทิตา",
@@ -488,7 +689,7 @@
     "gender": "หญิง",
     "level": "ปวช.",
     "major": "การบัญชี",
-    "major_detail": "การบัญชี (ปวช. / ปวส.)",
+    "major_detail": "การบัญชี",
     "gpa": 3.88,
     "school_original": "อนุบาลท่าปลา(ชุมชนร่วมจิต)",
     "school_standardized": "โรงเรียนอนุบาลท่าปลา (ชุมชนร่วมจิต)",
@@ -496,10 +697,10 @@
     "phone_guardian": "0810460787",
     "source": "ทั้ง 2 ไฟล์",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 25
+    "anomaly_detail": ""
   },
   {
+    "id": 36,
     "id_card": "1539901124101",
     "prefix": "นาย",
     "firstname": "ปกาศิต",
@@ -516,10 +717,10 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 26
+    "anomaly_detail": ""
   },
   {
+    "id": 37,
     "id_card": "1240401255120",
     "prefix": "นาย",
     "firstname": "พงศกร",
@@ -536,10 +737,10 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 27
+    "anomaly_detail": ""
   },
   {
+    "id": 38,
     "id_card": "1648900146575",
     "prefix": "นางสาว",
     "firstname": "พรทิพา",
@@ -556,10 +757,30 @@
     "phone_guardian": "0616689411",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": true,
-    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ระบบคัดเลือกข้อมูลที่ส่งครั้งล่าสุดเมื่อ 5/11/2026, 21:36:31)",
-    "id": 28
+    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ระบบคัดเลือกข้อมูลที่ส่งครั้งล่าสุดเมื่อ 5/11/2026, 21:36:31)"
   },
   {
+    "id": 39,
+    "id_card": "1539901058779",
+    "prefix": "นางสาว",
+    "firstname": "พรนับพัน",
+    "lastname": "นาคะเกตุ",
+    "fullname": "พรนับพัน นาคะเกตุ",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "การบัญชี",
+    "major_detail": "การบัญชี",
+    "gpa": 3.85,
+    "school_original": "อุตรดิตถ์ดรุณี",
+    "school_standardized": "โรงเรียนอุตรดิตถ์ดรุณี",
+    "phone_student": "",
+    "phone_guardian": "",
+    "source": "00-รวม-file70",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 40,
     "id_card": "1539300034344",
     "prefix": "นางสาว",
     "firstname": "ภัทราพร",
@@ -576,10 +797,10 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 29
+    "anomaly_detail": ""
   },
   {
+    "id": 41,
     "id_card": "1539901117473",
     "prefix": "นางสาว",
     "firstname": "มณฑกาญจน์",
@@ -596,10 +817,10 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 30
+    "anomaly_detail": ""
   },
   {
+    "id": 42,
     "id_card": "1539901115306",
     "prefix": "นางสาว",
     "firstname": "วราพร",
@@ -616,30 +837,10 @@
     "phone_guardian": "0809307245",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": true,
-    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ระบบคัดเลือกข้อมูลที่ส่งครั้งล่าสุดเมื่อ 6/11/2026, 10:45:45)",
-    "id": 31
+    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 3 ครั้ง (ระบบคัดเลือกข้อมูลที่ส่งครั้งล่าสุดเมื่อ 6/11/2026, 10:45:45)"
   },
   {
-    "id_card": "1539901115306",
-    "prefix": "นางสาว",
-    "firstname": "วราพร เชื้ออ่ำ",
-    "lastname": "เชื้ออ่ำ",
-    "fullname": "วราพร เชื้ออ่ำ เชื้ออ่ำ",
-    "gender": "หญิง",
-    "level": "ปวช.",
-    "major": "การบัญชี",
-    "major_detail": "การบัญชี (ปวช. / ปวส.)",
-    "gpa": 2.8,
-    "school_original": "พิชัย",
-    "school_standardized": "โรงเรียนพิชัย",
-    "phone_student": "0910258916",
-    "phone_guardian": "0809307245",
-    "source": "แบบแจ้งความประสงค์ฯ",
-    "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 32
-  },
-  {
+    "id": 43,
     "id_card": "1508500024449",
     "prefix": "นางสาว",
     "firstname": "วัลย์ระวี",
@@ -656,10 +857,10 @@
     "phone_guardian": "0922492598",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 33
+    "anomaly_detail": ""
   },
   {
+    "id": 44,
     "id_card": "1539901126511",
     "prefix": "นางสาว",
     "firstname": "วิภาดา",
@@ -676,10 +877,10 @@
     "phone_guardian": "0655715510",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 34
+    "anomaly_detail": ""
   },
   {
+    "id": 45,
     "id_card": "1200601498166",
     "prefix": "นางสาว",
     "firstname": "วิลาวรรณ",
@@ -696,10 +897,30 @@
     "phone_guardian": "0849563539",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 35
+    "anomaly_detail": ""
   },
   {
+    "id": 46,
+    "id_card": "1539901103740",
+    "prefix": "นางสาว",
+    "firstname": "ศศิวิมล",
+    "lastname": "เขียวสดใส",
+    "fullname": "ศศิวิมล เขียวสดใส",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "การบัญชี",
+    "major_detail": "การบัญชี",
+    "gpa": 3.99,
+    "school_original": "อุตรดิตถ์ดรุณี",
+    "school_standardized": "โรงเรียนอุตรดิตถ์ดรุณี",
+    "phone_student": "",
+    "phone_guardian": "",
+    "source": "00-รวม-file70",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 47,
     "id_card": "1539901116744",
     "prefix": "นาย",
     "firstname": "สายไหม",
@@ -716,10 +937,10 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 36
+    "anomaly_detail": ""
   },
   {
+    "id": 48,
     "id_card": "1407700067290",
     "prefix": "นางสาว",
     "firstname": "สุกัญญา",
@@ -736,10 +957,30 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 37
+    "anomaly_detail": ""
   },
   {
+    "id": 49,
+    "id_card": "1530701167215",
+    "prefix": "เด็กหญิง",
+    "firstname": "อัญชัญ",
+    "lastname": "จันทร์สา",
+    "fullname": "อัญชัญ จันทร์สา",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "การบัญชี",
+    "major_detail": "การบัญชี",
+    "gpa": 3.41,
+    "school_original": "บ้านโคนพิทยา",
+    "school_standardized": "โรงเรียนบ้านโคนพิทยา",
+    "phone_student": "",
+    "phone_guardian": "",
+    "source": "00-รวม-file70",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 50,
     "id_card": "2539901118704",
     "prefix": "นาย",
     "firstname": "เอกวัฒน์",
@@ -756,10 +997,50 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 38
+    "anomaly_detail": ""
   },
   {
+    "id": 51,
+    "id_card": "1219901363205",
+    "prefix": "นางสาว",
+    "firstname": "รวินท์นิภา",
+    "lastname": "ไตรภพ",
+    "fullname": "รวินท์นิภา ไตรภพ",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "การออกแบบ",
+    "major_detail": "การออกแบบ (ปวช.)",
+    "gpa": 4.0,
+    "school_original": "อุตรดิตถ์ดรุณี",
+    "school_standardized": "โรงเรียนอุตรดิตถ์ดรุณี",
+    "phone_student": "0639040413",
+    "phone_guardian": "0613192651",
+    "source": "แบบแจ้งความประสงค์ฯ",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 52,
+    "id_card": "1539901057616",
+    "prefix": "นาย",
+    "firstname": "เมธาสิทธิ์",
+    "lastname": "ชุ่มกลิ่น",
+    "fullname": "เมธาสิทธิ์ ชุ่มกลิ่น",
+    "gender": "ชาย",
+    "level": "ปวช.",
+    "major": "การออกแบบ",
+    "major_detail": "การออกแบบ (ปวช.)",
+    "gpa": 2.37,
+    "school_original": "เซนต์เทเรซา",
+    "school_standardized": "โรงเรียนเซนต์เทเรซา",
+    "phone_student": "0958051986",
+    "phone_guardian": "0981020885",
+    "source": "แบบแจ้งความประสงค์ฯ",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 53,
     "id_card": "1539901133908",
     "prefix": "นางสาว",
     "firstname": "กัญญาภัทร",
@@ -776,10 +1057,30 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 39
+    "anomaly_detail": ""
   },
   {
+    "id": 54,
+    "id_card": "1539901135072",
+    "prefix": "นาย",
+    "firstname": "กิตติศักดิ์",
+    "lastname": "เชื่อนพคุณ",
+    "fullname": "กิตติศักดิ์ เชื่อนพคุณ",
+    "gender": "ชาย",
+    "level": "ปวช.",
+    "major": "การโรงแรม",
+    "major_detail": "การโรงแรม ระบบทวิภาคี (ปวช. / ปวส.)",
+    "gpa": 3.27,
+    "school_original": "หวัวเฉียว",
+    "school_standardized": "โรงเรียนหัวเฉียว",
+    "phone_student": "0832409454",
+    "phone_guardian": "0892673300",
+    "source": "แบบแจ้งความประสงค์ฯ",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 55,
     "id_card": "1648900156341",
     "prefix": "นางสาว",
     "firstname": "จงรักษ์",
@@ -796,10 +1097,10 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 40
+    "anomaly_detail": ""
   },
   {
+    "id": 56,
     "id_card": "1104200820631",
     "prefix": "นางสาว",
     "firstname": "จันทร์จิรา",
@@ -816,10 +1117,10 @@
     "phone_guardian": "0956658765",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 41
+    "anomaly_detail": ""
   },
   {
+    "id": 57,
     "id_card": "1770401358048",
     "prefix": "นางสาว",
     "firstname": "ชนัญธิดา",
@@ -836,10 +1137,10 @@
     "phone_guardian": "0928748459",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 42
+    "anomaly_detail": ""
   },
   {
+    "id": 58,
     "id_card": "1608800045831",
     "prefix": "นาย",
     "firstname": "ต้นกล้า",
@@ -856,10 +1157,10 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 43
+    "anomaly_detail": ""
   },
   {
+    "id": 59,
     "id_card": "1539901126081",
     "prefix": "นาย",
     "firstname": "ธิติวุฒิ",
@@ -876,10 +1177,50 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 44
+    "anomaly_detail": ""
   },
   {
+    "id": 60,
+    "id_card": "1104100063668",
+    "prefix": "นางสาว",
+    "firstname": "ปุณิกา",
+    "lastname": "พุ่มกนก",
+    "fullname": "ปุณิกา พุ่มกนก",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "การโรงแรม",
+    "major_detail": "การโรงแรม ระบบทวิภาคี (ปวช. / ปวส.)",
+    "gpa": 3.38,
+    "school_original": "เทศบาลท่าอิฐ",
+    "school_standardized": "โรงเรียนเทศบาลท่าอิฐ",
+    "phone_student": "0648429618",
+    "phone_guardian": "0849888692",
+    "source": "แบบแจ้งความประสงค์ฯ",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 61,
+    "id_card": "1539901115896",
+    "prefix": "นางสาว",
+    "firstname": "พิยะนันท์",
+    "lastname": "เด็ดขาด",
+    "fullname": "พิยะนันท์ เด็ดขาด",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "การโรงแรม",
+    "major_detail": "การโรงแรม ระบบทวิภาคี (ปวช. / ปวส.)",
+    "gpa": 3.39,
+    "school_original": "หวัวเฉียว",
+    "school_standardized": "โรงเรียนหัวเฉียว",
+    "phone_student": "0801413021",
+    "phone_guardian": "0653048934",
+    "source": "แบบแจ้งความประสงค์ฯ",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 62,
     "id_card": "1538400024781",
     "prefix": "นางสาว",
     "firstname": "ลลิตวรรณ",
@@ -896,10 +1237,10 @@
     "phone_guardian": "0800011944",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 45
+    "anomaly_detail": ""
   },
   {
+    "id": 63,
     "id_card": "1539901122396",
     "prefix": "นางสาว",
     "firstname": "วราลักษณ์",
@@ -916,10 +1257,10 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 46
+    "anomaly_detail": ""
   },
   {
+    "id": 64,
     "id_card": "1539901122957",
     "prefix": "นาย",
     "firstname": "ศดานันท์",
@@ -936,10 +1277,10 @@
     "phone_guardian": "0924511491",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 47
+    "anomaly_detail": ""
   },
   {
+    "id": 65,
     "id_card": "1539901135943",
     "prefix": "นางสาว",
     "firstname": "ศิริลักษณ์",
@@ -948,7 +1289,7 @@
     "gender": "หญิง",
     "level": "ปวช.",
     "major": "การโรงแรม",
-    "major_detail": "การโรงแรม ระบบทวิภาคี (ปวช. / ปวส.)",
+    "major_detail": "ปวช. การโรงแรม",
     "gpa": 3.88,
     "school_original": "ชุมชนเมืองปากฝาง",
     "school_standardized": "โรงเรียนชุมชนเมืองปากฝาง",
@@ -956,10 +1297,10 @@
     "phone_guardian": "0973392695",
     "source": "ทั้ง 2 ไฟล์",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 48
+    "anomaly_detail": ""
   },
   {
+    "id": 66,
     "id_card": "1102004316869",
     "prefix": "นางสาว",
     "firstname": "อภิภาวดี",
@@ -976,10 +1317,10 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 49
+    "anomaly_detail": ""
   },
   {
+    "id": 67,
     "id_card": "1539901144101",
     "prefix": "นางสาว",
     "firstname": "อริสรา",
@@ -996,10 +1337,10 @@
     "phone_guardian": "0649505701",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": true,
-    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ระบบคัดเลือกข้อมูลที่ส่งครั้งล่าสุดเมื่อ 21/11/2026, 19:04:56)",
-    "id": 50
+    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ระบบคัดเลือกข้อมูลที่ส่งครั้งล่าสุดเมื่อ 21/11/2026, 19:04:56)"
   },
   {
+    "id": 68,
     "id_card": "1539901118194",
     "prefix": "นางสาว",
     "firstname": "เก็จแก้ว",
@@ -1016,10 +1357,50 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 51
+    "anomaly_detail": ""
   },
   {
+    "id": 69,
+    "id_card": "1539901114989",
+    "prefix": "นางสาว",
+    "firstname": "ชนิดาภา",
+    "lastname": "วอนสร้อย",
+    "fullname": "ชนิดาภา วอนสร้อย",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "ดิจิทัลกราฟิก",
+    "major_detail": "ดิจิทัลกราฟิก (ปวช. / ปวส.)",
+    "gpa": 4.0,
+    "school_original": "อุตรดิตถ์ดรุณี",
+    "school_standardized": "โรงเรียนอุตรดิตถ์ดรุณี",
+    "phone_student": "0990097595",
+    "phone_guardian": "0815266089",
+    "source": "แบบแจ้งความประสงค์ฯ",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 70,
+    "id_card": "1539901108245",
+    "prefix": "นางสาว",
+    "firstname": "บุณยพร",
+    "lastname": "บุญเย็น",
+    "fullname": "บุณยพร บุญเย็น",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "ดิจิทัลกราฟิก",
+    "major_detail": "ดิจิทัลกราฟิก (ปวช. / ปวส.)",
+    "gpa": 3.39,
+    "school_original": "ศูนย์ส่งเสริมการเรียนรู้ระดับอำเภอเมืองอุตรดิตถ์",
+    "school_standardized": "ศูนย์ส่งเสริมการเรียนรู้ระดับอำเภอเมืองอุตรดิตถ์ (สกร.อุตรดิตถ์)",
+    "phone_student": "0654303168",
+    "phone_guardian": "0983827251",
+    "source": "แบบแจ้งความประสงค์ฯ",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 71,
     "id_card": "1539901137270",
     "prefix": "นางสาว",
     "firstname": "วรรณมณี",
@@ -1036,10 +1417,30 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 52
+    "anomaly_detail": ""
   },
   {
+    "id": 72,
+    "id_card": "1648900142651",
+    "prefix": "นางสาว",
+    "firstname": "ศศิประภา",
+    "lastname": "แน่นชารี",
+    "fullname": "ศศิประภา แน่นชารี",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "ดิจิทัลกราฟิก",
+    "major_detail": "ดิจิทัลกราฟิก (ปวช. / ปวส.)",
+    "gpa": 2.72,
+    "school_original": "อุตรดิตถ์",
+    "school_standardized": "โรงเรียนอุตรดิตถ์",
+    "phone_student": "0952294053",
+    "phone_guardian": "0882752019",
+    "source": "แบบแจ้งความประสงค์ฯ",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 73,
     "id_card": "1539901113125",
     "prefix": "นางสาว",
     "firstname": "ณธิดา",
@@ -1056,30 +1457,30 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 53
+    "anomaly_detail": ""
   },
   {
-    "id_card": "1530701166545",
+    "id": 74,
+    "id_card": "1539901110827",
     "prefix": "นางสาว",
-    "firstname": "นริศร",
-    "lastname": "คำนุช",
-    "fullname": "นริศร คำนุช",
+    "firstname": "ประภัสสร",
+    "lastname": "เจริญลาภ",
+    "fullname": "ประภัสสร เจริญลาภ",
     "gender": "หญิง",
     "level": "ปวช.",
     "major": "ธุรกิจคหกรรม / การบริหารงานคหกรรมศาสตร์",
-    "major_detail": "ปวช. ธุรกิจคหกรรม",
-    "gpa": 3.85,
-    "school_original": "บ้านนาอิซาง",
-    "school_standardized": "โรงเรียนบ้านนาอิซาง",
-    "phone_student": "",
-    "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "major_detail": "ธุรกิจคหกรรม (ปวช.) / การบริหารงานคหกรรมศาสตร์ (ปวส.)",
+    "gpa": 3.0,
+    "school_original": "โรงเรียนหวัวเฉียว",
+    "school_standardized": "โรงเรียนหัวเฉียว",
+    "phone_student": "0983197063",
+    "phone_guardian": "0929157897",
+    "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 54
+    "anomaly_detail": ""
   },
   {
+    "id": 75,
     "id_card": "1539901107290",
     "prefix": "นาย",
     "firstname": "สงกรานต์",
@@ -1096,10 +1497,10 @@
     "phone_guardian": "0882623350",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 55
+    "anomaly_detail": ""
   },
   {
+    "id": 76,
     "id_card": "1538400024811",
     "prefix": "นาย",
     "firstname": "สมชาย",
@@ -1108,7 +1509,7 @@
     "gender": "ชาย",
     "level": "ปวช.",
     "major": "ธุรกิจคหกรรม / การบริหารงานคหกรรมศาสตร์",
-    "major_detail": "ธุรกิจคหกรรม (ปวช.) / การบริหารงานคหกรรมศาสตร์ (ปวส.)",
+    "major_detail": "ปวช. ธุรกิจคหกรรม",
     "gpa": 3.45,
     "school_original": "ชุมชนเมืองปากฝาง",
     "school_standardized": "โรงเรียนชุมชนเมืองปากฝาง",
@@ -1116,10 +1517,10 @@
     "phone_guardian": "0652860247",
     "source": "ทั้ง 2 ไฟล์",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 56
+    "anomaly_detail": ""
   },
   {
+    "id": 77,
     "id_card": "1539901126073",
     "prefix": "นางสาว",
     "firstname": "กัลย์สุดา",
@@ -1128,7 +1529,7 @@
     "gender": "หญิง",
     "level": "ปวช.",
     "major": "ธุรกิจค้าปลีก / การจัดการธุรกิจค้าปลีก",
-    "major_detail": "ธุรกิจค้าปลีก (ปวช.) / การจัดการธุรกิจค้าปลีก ระบบทวิภาคี (ปวส.)",
+    "major_detail": "ปวช. ธุรกิจค้าปลีก (ระบบทวิภาคี)",
     "gpa": 3.15,
     "school_original": "ชุมชนผาเลือดวิทยาคาร",
     "school_standardized": "โรงเรียนชุมชนผาเลือดวิทยาคาร",
@@ -1136,10 +1537,30 @@
     "phone_guardian": "0810523872",
     "source": "ทั้ง 2 ไฟล์",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 57
+    "anomaly_detail": ""
   },
   {
+    "id": 78,
+    "id_card": "1539901152287",
+    "prefix": "นาวสาว",
+    "firstname": "จันทิมาพร",
+    "lastname": "วันแดง",
+    "fullname": "จันทิมาพร วันแดง",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "ธุรกิจค้าปลีก / การจัดการธุรกิจค้าปลีก",
+    "major_detail": "ธุรกิจค้าปลีก (ระบบทวิภาคี)",
+    "gpa": 3.0,
+    "school_original": "ทุ่งกะโล่วิทยา",
+    "school_standardized": "โรงเรียนทุ่งกะโล่วิทยา",
+    "phone_student": "",
+    "phone_guardian": "",
+    "source": "00-รวม-file70",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 79,
     "id_card": "1489900706964",
     "prefix": "นางสาว",
     "firstname": "ชุติกาญจน์",
@@ -1156,10 +1577,10 @@
     "phone_guardian": "0832470656",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 58
+    "anomaly_detail": ""
   },
   {
+    "id": 80,
     "id_card": "1539901113567",
     "prefix": "นางสาว",
     "firstname": "ฐานิตา",
@@ -1176,10 +1597,30 @@
     "phone_guardian": "0825537176",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 59
+    "anomaly_detail": ""
   },
   {
+    "id": 81,
+    "id_card": "1539901128475",
+    "prefix": "นาย",
+    "firstname": "ณัฐพงษ์",
+    "lastname": "สีคงเพชร์",
+    "fullname": "ณัฐพงษ์ สีคงเพชร์",
+    "gender": "ชาย",
+    "level": "ปวช.",
+    "major": "ธุรกิจค้าปลีก / การจัดการธุรกิจค้าปลีก",
+    "major_detail": "ธุรกิจค้าปลีก (ปวช.) / การจัดการธุรกิจค้าปลีก ระบบทวิภาคี (ปวส.)",
+    "gpa": 2.09,
+    "school_original": "พิชัย",
+    "school_standardized": "โรงเรียนพิชัย",
+    "phone_student": "0965025846",
+    "phone_guardian": "0618307733",
+    "source": "แบบแจ้งความประสงค์ฯ",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 82,
     "id_card": "1539901126375",
     "prefix": "นางสาว",
     "firstname": "ณัฐรดา",
@@ -1196,10 +1637,10 @@
     "phone_guardian": "0949313054",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": true,
-    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ระบบคัดเลือกข้อมูลที่ส่งครั้งล่าสุดเมื่อ 31/10/2026, 11:31:35)",
-    "id": 60
+    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ระบบคัดเลือกข้อมูลที่ส่งครั้งล่าสุดเมื่อ 31/10/2026, 11:31:35)"
   },
   {
+    "id": 83,
     "id_card": "1539901111963",
     "prefix": "นางสาว",
     "firstname": "ตรีคูณ",
@@ -1216,10 +1657,30 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 61
+    "anomaly_detail": ""
   },
   {
+    "id": 84,
+    "id_card": "1539901103847",
+    "prefix": "นาย",
+    "firstname": "นันทกร",
+    "lastname": "มีมาสุข",
+    "fullname": "นันทกร มีมาสุข",
+    "gender": "ชาย",
+    "level": "ปวช.",
+    "major": "ธุรกิจค้าปลีก / การจัดการธุรกิจค้าปลีก",
+    "major_detail": "ธุรกิจค้าปลีก (ปวช.) / การจัดการธุรกิจค้าปลีก ระบบทวิภาคี (ปวส.)",
+    "gpa": 3.39,
+    "school_original": "โรงเรียนพิชัย",
+    "school_standardized": "โรงเรียนพิชัย",
+    "phone_student": "0918564530",
+    "phone_guardian": "0858718537",
+    "source": "แบบแจ้งความประสงค์ฯ",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 85,
     "id_card": "1539300034697",
     "prefix": "นางสาว",
     "firstname": "น้ำมนต์",
@@ -1228,7 +1689,7 @@
     "gender": "หญิง",
     "level": "ปวช.",
     "major": "ธุรกิจค้าปลีก / การจัดการธุรกิจค้าปลีก",
-    "major_detail": "ธุรกิจค้าปลีก (ปวช.) / การจัดการธุรกิจค้าปลีก ระบบทวิภาคี (ปวส.)",
+    "major_detail": "ธุรกิจค้าปลีก (ระบบทวิภาคี)",
     "gpa": 3.37,
     "school_original": "อนุบาลท่าปลา(ชุมชนร่วมจิต)",
     "school_standardized": "โรงเรียนอนุบาลท่าปลา (ชุมชนร่วมจิต)",
@@ -1236,10 +1697,10 @@
     "phone_guardian": "0932169929",
     "source": "ทั้ง 2 ไฟล์",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 62
+    "anomaly_detail": ""
   },
   {
+    "id": 86,
     "id_card": "1539901104860",
     "prefix": "นางสาว",
     "firstname": "บัณฑิตา",
@@ -1248,7 +1709,7 @@
     "gender": "หญิง",
     "level": "ปวช.",
     "major": "ธุรกิจค้าปลีก / การจัดการธุรกิจค้าปลีก",
-    "major_detail": "ธุรกิจค้าปลีก (ปวช.) / การจัดการธุรกิจค้าปลีก ระบบทวิภาคี (ปวส.)",
+    "major_detail": "ปวช. ธุรกิจค้าปลีก (ระบบทวิภาคี)",
     "gpa": 3.83,
     "school_original": "ชุมชนเมืองปากฝาง",
     "school_standardized": "โรงเรียนชุมชนเมืองปากฝาง",
@@ -1256,10 +1717,10 @@
     "phone_guardian": "0994749601",
     "source": "ทั้ง 2 ไฟล์",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 63
+    "anomaly_detail": ""
   },
   {
+    "id": 87,
     "id_card": "1149500044461",
     "prefix": "นาย",
     "firstname": "บารมี",
@@ -1268,7 +1729,7 @@
     "gender": "ชาย",
     "level": "ปวช.",
     "major": "ธุรกิจค้าปลีก / การจัดการธุรกิจค้าปลีก",
-    "major_detail": "ธุรกิจค้าปลีก (ปวช.) / การจัดการธุรกิจค้าปลีก ระบบทวิภาคี (ปวส.)",
+    "major_detail": "ปวช. ธุรกิจค้าปลีก (ระบบทวิภาคี)",
     "gpa": 3.89,
     "school_original": "ชุมชนผาเลือดวิทยาคาร",
     "school_standardized": "โรงเรียนชุมชนผาเลือดวิทยาคาร",
@@ -1276,10 +1737,30 @@
     "phone_guardian": "0815411266",
     "source": "ทั้ง 2 ไฟล์",
     "has_anomaly": true,
-    "anomaly_detail": "เลขบัตรประชาชนในแบบฟอร์มกรอกเพียง 12 หลัก (ระบบกู้คืน 13 หลักจากไฟล์ 00-รวม ให้สมบูรณ์)",
-    "id": 64
+    "anomaly_detail": "เลขบัตรประชาชนในแบบฟอร์มไม่ครบ 13 หลัก (114950004441) ระบบยึดเลขสมบูรณ์จากไฟล์รวม"
   },
   {
+    "id": 88,
+    "id_card": "1539901117236",
+    "prefix": "นาวสาว",
+    "firstname": "พรชนก",
+    "lastname": "แสนห้อย",
+    "fullname": "พรชนก แสนห้อย",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "ธุรกิจค้าปลีก / การจัดการธุรกิจค้าปลีก",
+    "major_detail": "ธุรกิจค้าปลีก (ระบบทวิภาคี)",
+    "gpa": 2.75,
+    "school_original": "ทุ่งกะโล่วิทยา",
+    "school_standardized": "โรงเรียนทุ่งกะโล่วิทยา",
+    "phone_student": "",
+    "phone_guardian": "",
+    "source": "00-รวม-file70",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 89,
     "id_card": "1407700067397",
     "prefix": "นางสาว",
     "firstname": "พรนภา",
@@ -1296,10 +1777,10 @@
     "phone_guardian": "0647075249",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 65
+    "anomaly_detail": ""
   },
   {
+    "id": 90,
     "id_card": "1103704645726",
     "prefix": "นางสาว",
     "firstname": "พาฝัน",
@@ -1316,10 +1797,10 @@
     "phone_guardian": "0861122562",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 66
+    "anomaly_detail": ""
   },
   {
+    "id": 91,
     "id_card": "1539901142834",
     "prefix": "นางสาว",
     "firstname": "พิมพ์ชนก",
@@ -1336,10 +1817,10 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 67
+    "anomaly_detail": ""
   },
   {
+    "id": 92,
     "id_card": "1209702718534",
     "prefix": "นางสาว",
     "firstname": "ภัทราพร",
@@ -1356,10 +1837,30 @@
     "phone_guardian": "0801170805",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 68
+    "anomaly_detail": ""
   },
   {
+    "id": 93,
+    "id_card": "1539901132227",
+    "prefix": "นาวสาว",
+    "firstname": "ภัทรินทร์",
+    "lastname": "บุญแป้น",
+    "fullname": "ภัทรินทร์ บุญแป้น",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "ธุรกิจค้าปลีก / การจัดการธุรกิจค้าปลีก",
+    "major_detail": "ธุรกิจค้าปลีก (ระบบทวิภาคี)",
+    "gpa": 2.86,
+    "school_original": "ทุ่งกะโล่วิทยา",
+    "school_standardized": "โรงเรียนทุ่งกะโล่วิทยา",
+    "phone_student": "",
+    "phone_guardian": "",
+    "source": "00-รวม-file70",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 94,
     "id_card": "1539901115128",
     "prefix": "นางสาว",
     "firstname": "วชิราภรณ์",
@@ -1376,10 +1877,10 @@
     "phone_guardian": "0931941409",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": true,
-    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ระบบคัดเลือกข้อมูลที่ส่งครั้งล่าสุดเมื่อ 31/10/2026, 11:29:53)",
-    "id": 69
+    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ระบบคัดเลือกข้อมูลที่ส่งครั้งล่าสุดเมื่อ 31/10/2026, 11:29:53)"
   },
   {
+    "id": 95,
     "id_card": "1439600131770",
     "prefix": "นางสาว",
     "firstname": "วนัดชญา",
@@ -1396,10 +1897,10 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 70
+    "anomaly_detail": ""
   },
   {
+    "id": 96,
     "id_card": "1539901116213",
     "prefix": "นางสาว",
     "firstname": "วนิดา",
@@ -1408,7 +1909,7 @@
     "gender": "หญิง",
     "level": "ปวช.",
     "major": "ธุรกิจค้าปลีก / การจัดการธุรกิจค้าปลีก",
-    "major_detail": "ธุรกิจค้าปลีก (ปวช.) / การจัดการธุรกิจค้าปลีก ระบบทวิภาคี (ปวส.)",
+    "major_detail": "ธุรกิจค้าปลีก (ระบบทวิภาคี)",
     "gpa": 3.08,
     "school_original": "อนุบาลท่าปลา(ชุมชนร่วมจิต)",
     "school_standardized": "โรงเรียนอนุบาลท่าปลา (ชุมชนร่วมจิต)",
@@ -1416,10 +1917,30 @@
     "phone_guardian": "0631651782",
     "source": "ทั้ง 2 ไฟล์",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 71
+    "anomaly_detail": ""
   },
   {
+    "id": 97,
+    "id_card": "1539901109128",
+    "prefix": "เด็กหญิง",
+    "firstname": "วิไลลักษณ์",
+    "lastname": "แสวงลาน",
+    "fullname": "วิไลลักษณ์ แสวงลาน",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "ธุรกิจค้าปลีก / การจัดการธุรกิจค้าปลีก",
+    "major_detail": "ธุรกิจค้าปลีก (ระบบทวิภาคี)",
+    "gpa": 3.68,
+    "school_original": "บ้านโคนพิทยา",
+    "school_standardized": "โรงเรียนบ้านโคนพิทยา",
+    "phone_student": "",
+    "phone_guardian": "",
+    "source": "00-รวม-file70",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 98,
     "id_card": "1539901131590",
     "prefix": "นาย",
     "firstname": "วุฒิภัทร",
@@ -1436,10 +1957,10 @@
     "phone_guardian": "0640315323",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 72
+    "anomaly_detail": ""
   },
   {
+    "id": 99,
     "id_card": "1149500044452",
     "prefix": "นาย",
     "firstname": "ศักดา",
@@ -1448,7 +1969,7 @@
     "gender": "ชาย",
     "level": "ปวช.",
     "major": "ธุรกิจค้าปลีก / การจัดการธุรกิจค้าปลีก",
-    "major_detail": "ธุรกิจค้าปลีก (ปวช.) / การจัดการธุรกิจค้าปลีก ระบบทวิภาคี (ปวส.)",
+    "major_detail": "ปวช. ธุรกิจค้าปลีก (ระบบทวิภาคี)",
     "gpa": 3.9,
     "school_original": "ชุมชนผาเลือดวิทยาคาร",
     "school_standardized": "โรงเรียนชุมชนผาเลือดวิทยาคาร",
@@ -1456,10 +1977,10 @@
     "phone_guardian": "0815411266",
     "source": "ทั้ง 2 ไฟล์",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 73
+    "anomaly_detail": ""
   },
   {
+    "id": 100,
     "id_card": "1539300034409",
     "prefix": "นางสาว",
     "firstname": "ศิรินภา",
@@ -1476,10 +1997,10 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 74
+    "anomaly_detail": ""
   },
   {
+    "id": 101,
     "id_card": "1539300034077",
     "prefix": "นางสาว",
     "firstname": "ศิริรัตน์",
@@ -1496,10 +2017,10 @@
     "phone_guardian": "0878400596",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 75
+    "anomaly_detail": ""
   },
   {
+    "id": 102,
     "id_card": "1539901122965",
     "prefix": "นางสาว",
     "firstname": "สุณิชา",
@@ -1516,10 +2037,10 @@
     "phone_guardian": "0660911172",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 76
+    "anomaly_detail": ""
   },
   {
+    "id": 103,
     "id_card": "1100704280865",
     "prefix": "นางสาว",
     "firstname": "หทัยชนก",
@@ -1536,10 +2057,10 @@
     "phone_guardian": "0925278273",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": true,
-    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ระบบคัดเลือกข้อมูลที่ส่งครั้งล่าสุดเมื่อ 31/10/2026, 11:31:46)",
-    "id": 77
+    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ระบบคัดเลือกข้อมูลที่ส่งครั้งล่าสุดเมื่อ 31/10/2026, 11:31:46)"
   },
   {
+    "id": 104,
     "id_card": "1539300035120",
     "prefix": "นางสาว",
     "firstname": "อธิชาดา",
@@ -1548,7 +2069,7 @@
     "gender": "หญิง",
     "level": "ปวช.",
     "major": "ธุรกิจค้าปลีก / การจัดการธุรกิจค้าปลีก",
-    "major_detail": "ธุรกิจค้าปลีก (ปวช.) / การจัดการธุรกิจค้าปลีก ระบบทวิภาคี (ปวส.)",
+    "major_detail": "ธุรกิจค้าปลีก (ระบบทวิภาคี)",
     "gpa": 3.06,
     "school_original": "อนุบาลท่าปลา(ชุมชนร่วมจิต)",
     "school_standardized": "โรงเรียนอนุบาลท่าปลา (ชุมชนร่วมจิต)",
@@ -1556,10 +2077,10 @@
     "phone_guardian": "0841531712",
     "source": "ทั้ง 2 ไฟล์",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 78
+    "anomaly_detail": ""
   },
   {
+    "id": 105,
     "id_card": "1739902569571",
     "prefix": "นางสาว",
     "firstname": "อรณพัฐ",
@@ -1576,10 +2097,10 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 79
+    "anomaly_detail": ""
   },
   {
+    "id": 106,
     "id_card": "1578000059235",
     "prefix": "นางสาว",
     "firstname": "เขมจิรา",
@@ -1588,18 +2109,18 @@
     "gender": "หญิง",
     "level": "ปวช.",
     "major": "ธุรกิจค้าปลีก / การจัดการธุรกิจค้าปลีก",
-    "major_detail": "ธุรกิจค้าปลีก (ปวช.) / การจัดการธุรกิจค้าปลีก ระบบทวิภาคี (ปวส.)",
-    "gpa": 3.23,
+    "major_detail": "ปวช. ธุรกิจค้าปลีก (ระบบทวิภาคี)",
+    "gpa": 3.24,
     "school_original": "ชุมชนเมืองปากฝาง",
     "school_standardized": "โรงเรียนชุมชนเมืองปากฝาง",
     "phone_student": "0960769790",
     "phone_guardian": "0639015090",
     "source": "ทั้ง 2 ไฟล์",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 80
+    "anomaly_detail": ""
   },
   {
+    "id": 107,
     "id_card": "1539901121675",
     "prefix": "นางสาว",
     "firstname": "เบญชญาทิพย์",
@@ -1616,10 +2137,10 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 81
+    "anomaly_detail": ""
   },
   {
+    "id": 108,
     "id_card": "1539901129234",
     "prefix": "นางสาว",
     "firstname": "พัสวี",
@@ -1628,18 +2149,18 @@
     "gender": "หญิง",
     "level": "ปวช.",
     "major": "วิจิตรศิลป์",
-    "major_detail": "วิจิตรศิลป์ (ปวช. / ปวส.)",
+    "major_detail": "วิจิตรศิลป์",
     "gpa": 3.44,
     "school_original": "อุตรดิตถ์ดรุณี",
     "school_standardized": "โรงเรียนอุตรดิตถ์ดรุณี",
     "phone_student": "0843649921",
     "phone_guardian": "0892847187",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "ทั้ง 2 ไฟล์",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 82
+    "anomaly_detail": ""
   },
   {
+    "id": 109,
     "id_card": "1539901110517",
     "prefix": "นางสาว",
     "firstname": "วาเศรษฐี",
@@ -1656,10 +2177,10 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 83
+    "anomaly_detail": ""
   },
   {
+    "id": 110,
     "id_card": "1539901089496",
     "prefix": "นาย",
     "firstname": "ศราวุฒิ",
@@ -1676,10 +2197,10 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 84
+    "anomaly_detail": ""
   },
   {
+    "id": 111,
     "id_card": "1539901130321",
     "prefix": "นางสาว",
     "firstname": "ศรินทิพย์",
@@ -1696,10 +2217,10 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 85
+    "anomaly_detail": ""
   },
   {
+    "id": 112,
     "id_card": "1539901133941",
     "prefix": "นางสาว",
     "firstname": "กฤษณา",
@@ -1716,10 +2237,10 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 86
+    "anomaly_detail": ""
   },
   {
+    "id": 113,
     "id_card": "1539901128114",
     "prefix": "นางสาว",
     "firstname": "ฐิติรัตน์",
@@ -1728,7 +2249,7 @@
     "gender": "หญิง",
     "level": "ปวช.",
     "major": "อาหารและโภชนาการ",
-    "major_detail": "อาหารและโภชนาการ (ปวช. / ปวส.)",
+    "major_detail": "อาหารและโภชนาการ",
     "gpa": 3.08,
     "school_original": "อนุบาลท่าปลา(ชุมชนร่วมจิต)",
     "school_standardized": "โรงเรียนอนุบาลท่าปลา (ชุมชนร่วมจิต)",
@@ -1736,10 +2257,30 @@
     "phone_guardian": "0904585814",
     "source": "ทั้ง 2 ไฟล์",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 87
+    "anomaly_detail": ""
   },
   {
+    "id": 114,
+    "id_card": "1539901107991",
+    "prefix": "นางสาว",
+    "firstname": "ณิชนันทน์",
+    "lastname": "ขันเอีย",
+    "fullname": "ณิชนันทน์ ขันเอีย",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "อาหารและโภชนาการ",
+    "major_detail": "อาหารและโภชนาการ (ปวช. / ปวส.)",
+    "gpa": 3.45,
+    "school_original": "โรงเรียนอุตรดิตถ์ดรุณี",
+    "school_standardized": "โรงเรียนอุตรดิตถ์ดรุณี",
+    "phone_student": "0614016798",
+    "phone_guardian": "0655089163",
+    "source": "แบบแจ้งความประสงค์ฯ",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 115,
     "id_card": "1539300034930",
     "prefix": "นาย",
     "firstname": "ธนพล",
@@ -1748,7 +2289,7 @@
     "gender": "ชาย",
     "level": "ปวช.",
     "major": "อาหารและโภชนาการ",
-    "major_detail": "อาหารและโภชนาการ (ปวช. / ปวส.)",
+    "major_detail": "อาหารและโภชนาการ",
     "gpa": 3.9,
     "school_original": "อนุบาลท่าปลา(ชุมชนร่วมจิต)",
     "school_standardized": "โรงเรียนอนุบาลท่าปลา (ชุมชนร่วมจิต)",
@@ -1756,10 +2297,10 @@
     "phone_guardian": "0631329530",
     "source": "ทั้ง 2 ไฟล์",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 88
+    "anomaly_detail": ""
   },
   {
+    "id": 116,
     "id_card": "1103400216787",
     "prefix": "นางสาว",
     "firstname": "ธิดารัตน์",
@@ -1776,10 +2317,30 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 89
+    "anomaly_detail": ""
   },
   {
+    "id": 117,
+    "id_card": "1539901137792",
+    "prefix": "นางสาว",
+    "firstname": "ปภาวีธนภรณ์",
+    "lastname": "อั่งพัวะ",
+    "fullname": "ปภาวีธนภรณ์ อั่งพัวะ",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "อาหารและโภชนาการ",
+    "major_detail": "อาหารและโภชนาการ (ปวช. / ปวส.)",
+    "gpa": 2.62,
+    "school_original": "บ้านห้วยมุ่น",
+    "school_standardized": "โรงเรียนบ้านห้วยมุ่น",
+    "phone_student": "0967617512",
+    "phone_guardian": "0917490617",
+    "source": "แบบแจ้งความประสงค์ฯ",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 118,
     "id_card": "1539901103243",
     "prefix": "นางสาว",
     "firstname": "ปรียาภัทร",
@@ -1796,10 +2357,10 @@
     "phone_guardian": "0810383901",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 90
+    "anomaly_detail": ""
   },
   {
+    "id": 119,
     "id_card": "1539901086101",
     "prefix": "นางสาว",
     "firstname": "พรทิพา",
@@ -1816,10 +2377,10 @@
     "phone_guardian": "0647408268",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 91
+    "anomaly_detail": ""
   },
   {
+    "id": 120,
     "id_card": "1539901131328",
     "prefix": "นางสาว",
     "firstname": "พิชญธิดา",
@@ -1836,10 +2397,30 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 92
+    "anomaly_detail": ""
   },
   {
+    "id": 121,
+    "id_card": "1103300292295",
+    "prefix": "นางสาว",
+    "firstname": "พิชญา",
+    "lastname": "สมนึก",
+    "fullname": "พิชญา สมนึก",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "อาหารและโภชนาการ",
+    "major_detail": "อาหารและโภชนาการ (ปวช. / ปวส.)",
+    "gpa": 2.5,
+    "school_original": "เมืองเชลียง",
+    "school_standardized": "โรงเรียนเมืองเชลียง",
+    "phone_student": "0812521174",
+    "phone_guardian": "0635962256",
+    "source": "แบบแจ้งความประสงค์ฯ",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 122,
     "id_card": "1649000043398",
     "prefix": "นาย",
     "firstname": "ภควัต",
@@ -1856,10 +2437,10 @@
     "phone_guardian": "0935173005",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 93
+    "anomaly_detail": ""
   },
   {
+    "id": 123,
     "id_card": "1539901100392",
     "prefix": "นาย",
     "firstname": "วชิรศรณ์",
@@ -1876,10 +2457,30 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 94
+    "anomaly_detail": ""
   },
   {
+    "id": 124,
+    "id_card": "1539901126162",
+    "prefix": "นางสาว",
+    "firstname": "วรรณกานต์",
+    "lastname": "ดาระดาษ",
+    "fullname": "วรรณกานต์ ดาระดาษ",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "อาหารและโภชนาการ",
+    "major_detail": "อาหารและโภชนาการ (ปวช. / ปวส.)",
+    "gpa": 2.46,
+    "school_original": "พิชัย",
+    "school_standardized": "โรงเรียนพิชัย",
+    "phone_student": "0840191464",
+    "phone_guardian": "0972719212",
+    "source": "แบบแจ้งความประสงค์ฯ",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 125,
     "id_card": "1539901111718",
     "prefix": "นางสาว",
     "firstname": "ศศิกาณต์",
@@ -1888,7 +2489,7 @@
     "gender": "หญิง",
     "level": "ปวช.",
     "major": "อาหารและโภชนาการ",
-    "major_detail": "อาหารและโภชนาการ (ปวช. / ปวส.)",
+    "major_detail": "ปวช. อาหารและโภชนาการ",
     "gpa": 3.97,
     "school_original": "ชุมชนเมืองปากฝาง",
     "school_standardized": "โรงเรียนชุมชนเมืองปากฝาง",
@@ -1896,10 +2497,10 @@
     "phone_guardian": "0842264758",
     "source": "ทั้ง 2 ไฟล์",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 95
+    "anomaly_detail": ""
   },
   {
+    "id": 126,
     "id_card": "1539901147399",
     "prefix": "นางสาว",
     "firstname": "สุมัชญา",
@@ -1916,10 +2517,10 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 96
+    "anomaly_detail": ""
   },
   {
+    "id": 127,
     "id_card": "1539901135986",
     "prefix": "นางสาว",
     "firstname": "อภิญญา",
@@ -1936,10 +2537,10 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 97
+    "anomaly_detail": ""
   },
   {
+    "id": 128,
     "id_card": "1118700209446",
     "prefix": "นาย",
     "firstname": "อภิสิทธิ์",
@@ -1948,18 +2549,18 @@
     "gender": "ชาย",
     "level": "ปวช.",
     "major": "อาหารและโภชนาการ",
-    "major_detail": "อาหารและโภชนาการ (ปวช. / ปวส.)",
-    "gpa": 2.61,
+    "major_detail": "ปวช. อาหารและโภชนาการ",
+    "gpa": 2.37,
     "school_original": "บ้านห้วยคอม",
     "school_standardized": "โรงเรียนบ้านห้วยคอม",
     "phone_student": "0958609688",
     "phone_guardian": "0624309541",
     "source": "ทั้ง 2 ไฟล์",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 98
+    "anomaly_detail": ""
   },
   {
+    "id": 129,
     "id_card": "1539901121136",
     "prefix": "นางสาว",
     "firstname": "อรภา",
@@ -1976,10 +2577,10 @@
     "phone_guardian": "0621847582",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 99
+    "anomaly_detail": ""
   },
   {
+    "id": 130,
     "id_card": "1539300034352",
     "prefix": "นางสาว",
     "firstname": "กัญญาณัฐ",
@@ -1996,10 +2597,10 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 100
+    "anomaly_detail": ""
   },
   {
+    "id": 131,
     "id_card": "1539901125638",
     "prefix": "นางสาว",
     "firstname": "กัญญารัตน์",
@@ -2008,7 +2609,7 @@
     "gender": "หญิง",
     "level": "ปวช.",
     "major": "เทคโนโลยีธุรกิจดิจิทัล",
-    "major_detail": "เทคโนโลยีธุรกิจดิจิทัล (ปวช. / ปวส.)",
+    "major_detail": "ปวช.เทคโนโลยีธุรกิจดิจิทัล",
     "gpa": 3.69,
     "school_original": "แสนตอวิทยา",
     "school_standardized": "โรงเรียนแสนตอวิทยา",
@@ -2016,10 +2617,10 @@
     "phone_guardian": "0984316224",
     "source": "ทั้ง 2 ไฟล์",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 101
+    "anomaly_detail": ""
   },
   {
+    "id": 132,
     "id_card": "1539300034271",
     "prefix": "นาย",
     "firstname": "กันต์ยาวิชญ์",
@@ -2028,7 +2629,7 @@
     "gender": "ชาย",
     "level": "ปวช.",
     "major": "เทคโนโลยีธุรกิจดิจิทัล",
-    "major_detail": "เทคโนโลยีธุรกิจดิจิทัล (ปวช. / ปวส.)",
+    "major_detail": "ปวช. เทคโนโลยีธุรกิจดิจิทัล",
     "gpa": 3.03,
     "school_original": "ชุมชนผาเลือดวิทยาคาร",
     "school_standardized": "โรงเรียนชุมชนผาเลือดวิทยาคาร",
@@ -2036,10 +2637,10 @@
     "phone_guardian": "0835068841",
     "source": "ทั้ง 2 ไฟล์",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 102
+    "anomaly_detail": ""
   },
   {
+    "id": 133,
     "id_card": "1110301535415",
     "prefix": "นาย",
     "firstname": "ธนวิบูลย์",
@@ -2056,10 +2657,10 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 103
+    "anomaly_detail": ""
   },
   {
+    "id": 134,
     "id_card": "1103704685574",
     "prefix": "นาย",
     "firstname": "ธนากร",
@@ -2076,10 +2677,10 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 104
+    "anomaly_detail": ""
   },
   {
+    "id": 135,
     "id_card": "1159900549837",
     "prefix": "นางสาว",
     "firstname": "ปวินธิดา",
@@ -2096,10 +2697,30 @@
     "phone_guardian": "0871152640",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 105
+    "anomaly_detail": ""
   },
   {
+    "id": 136,
+    "id_card": "1659100024115",
+    "prefix": "เด็กหญิง",
+    "firstname": "พัชรพร",
+    "lastname": "ทรัพย์ทอง",
+    "fullname": "พัชรพร ทรัพย์ทอง",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "เทคโนโลยีธุรกิจดิจิทัล",
+    "major_detail": "เทคโนโลยีธุรกิจดิจิทัล",
+    "gpa": 3.01,
+    "school_original": "บ้านโคนพิทยา",
+    "school_standardized": "โรงเรียนบ้านโคนพิทยา",
+    "phone_student": "",
+    "phone_guardian": "",
+    "source": "00-รวม-file70",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 137,
     "id_card": "1539901113796",
     "prefix": "นาย",
     "firstname": "ฤทธิชัย",
@@ -2116,10 +2737,10 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 106
+    "anomaly_detail": ""
   },
   {
+    "id": 138,
     "id_card": "1539901132499",
     "prefix": "นางสาว",
     "firstname": "วชิรญาณ์",
@@ -2128,7 +2749,7 @@
     "gender": "หญิง",
     "level": "ปวช.",
     "major": "เทคโนโลยีธุรกิจดิจิทัล",
-    "major_detail": "เทคโนโลยีธุรกิจดิจิทัล (ปวช. / ปวส.)",
+    "major_detail": "ปวช. เทคโนโลยีธุรกิจดิจิทัล",
     "gpa": 3.47,
     "school_original": "ชุมชนผาเลือดวิทยาคาร",
     "school_standardized": "โรงเรียนชุมชนผาเลือดวิทยาคาร",
@@ -2136,10 +2757,10 @@
     "phone_guardian": "0652107411",
     "source": "ทั้ง 2 ไฟล์",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 107
+    "anomaly_detail": ""
   },
   {
+    "id": 139,
     "id_card": "1539901138250",
     "prefix": "นาย",
     "firstname": "วีรวัฒน์",
@@ -2156,10 +2777,30 @@
     "phone_guardian": "0982619281",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 108
+    "anomaly_detail": ""
   },
   {
+    "id": 140,
+    "id_card": "1539901142982",
+    "prefix": "นางสาว",
+    "firstname": "สิริประภาภรณ์",
+    "lastname": "เเก้วน้อย",
+    "fullname": "สิริประภาภรณ์ เเก้วน้อย",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "เทคโนโลยีธุรกิจดิจิทัล",
+    "major_detail": "เทคโนโลยีธุรกิจดิจิทัล (ปวช. / ปวส.)",
+    "gpa": 3.13,
+    "school_original": "หวัวเฉียว",
+    "school_standardized": "โรงเรียนหัวเฉียว",
+    "phone_student": "0864847798",
+    "phone_guardian": "0980062492",
+    "source": "แบบแจ้งความประสงค์ฯ",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 141,
     "id_card": "1200901653957",
     "prefix": "นางสาว",
     "firstname": "สุภัสธารา",
@@ -2176,10 +2817,30 @@
     "phone_guardian": "0897035454",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 109
+    "anomaly_detail": ""
   },
   {
+    "id": 142,
+    "id_card": "1639800450567",
+    "prefix": "นางสาว",
+    "firstname": "กัญญาวีร์",
+    "lastname": "มีจันทร์",
+    "fullname": "กัญญาวีร์ มีจันทร์",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "แฟชั่นและสิ่งทอ / เทคโนโลยีแฟชั่นและเครื่องแต่งกาย",
+    "major_detail": "แฟชั่นและสิ่งทอ (ปวช.) / เทคโนโลยีแฟชั่นและเครื่องแต่งกาย (ปวส.)",
+    "gpa": 3.2,
+    "school_original": "องค์การบริหารส่วนจังหวัดอุตรดิตถ์",
+    "school_standardized": "โรงเรียนองค์การบริหารส่วนจังหวัดอุตรดิตถ์",
+    "phone_student": "0858812760",
+    "phone_guardian": "0644251937",
+    "source": "แบบแจ้งความประสงค์ฯ",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 143,
     "id_card": "1539300034379",
     "prefix": "นาย",
     "firstname": "จินตพงศ์",
@@ -2196,10 +2857,130 @@
     "phone_guardian": "0818386589",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 110
+    "anomaly_detail": ""
   },
   {
+    "id": 144,
+    "id_card": "1539901118607",
+    "prefix": "นางสาว",
+    "firstname": "น.สสิรินทรา",
+    "lastname": "คำเพ็ง",
+    "fullname": "น.สสิรินทรา คำเพ็ง",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "แฟชั่นและสิ่งทอ / เทคโนโลยีแฟชั่นและเครื่องแต่งกาย",
+    "major_detail": "แฟชั่นและสิ่งทอ (ปวช.) / เทคโนโลยีแฟชั่นและเครื่องแต่งกาย (ปวส.)",
+    "gpa": 2.6,
+    "school_original": "หวัวเฉียว",
+    "school_standardized": "โรงเรียนหัวเฉียว",
+    "phone_student": "0620162071",
+    "phone_guardian": "0654833419",
+    "source": "แบบแจ้งความประสงค์ฯ",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 145,
+    "id_card": "1539901123074",
+    "prefix": "นางสาว",
+    "firstname": "มาริสา",
+    "lastname": "โยธานน",
+    "fullname": "มาริสา โยธานน",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "แฟชั่นและสิ่งทอ / เทคโนโลยีแฟชั่นและเครื่องแต่งกาย",
+    "major_detail": "แฟชั่นและสิ่งทอ (ปวช.) / เทคโนโลยีแฟชั่นและเครื่องแต่งกาย (ปวส.)",
+    "gpa": 3.32,
+    "school_original": "ไทยรัฐวิทยา๕",
+    "school_standardized": "โรงเรียนไทยรัฐวิทยา ๕",
+    "phone_student": "0807531236",
+    "phone_guardian": "0929158518",
+    "source": "แบบแจ้งความประสงค์ฯ",
+    "has_anomaly": true,
+    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ระบบคัดเลือกข้อมูลที่ส่งครั้งล่าสุดเมื่อ 3/12/2026, 13:54:31)"
+  },
+  {
+    "id": 146,
+    "id_card": "1539901130208",
+    "prefix": "นางสาว",
+    "firstname": "สุภัสตรา",
+    "lastname": "แจ้งเปี่ยม",
+    "fullname": "สุภัสตรา แจ้งเปี่ยม",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "แฟชั่นและสิ่งทอ / เทคโนโลยีแฟชั่นและเครื่องแต่งกาย",
+    "major_detail": "แฟชั่นและสิ่งทอ (ปวช.) / เทคโนโลยีแฟชั่นและเครื่องแต่งกาย (ปวส.)",
+    "gpa": 3.0,
+    "school_original": "โรงเรียนหวัวเฉียว",
+    "school_standardized": "โรงเรียนหัวเฉียว",
+    "phone_student": "0840821663",
+    "phone_guardian": "0840821663",
+    "source": "แบบแจ้งความประสงค์ฯ",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 147,
+    "id_card": "1539901108563",
+    "prefix": "นางสาว",
+    "firstname": "เนตรนภิส",
+    "lastname": "เนียฝอย",
+    "fullname": "เนตรนภิส เนียฝอย",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "แฟชั่นและสิ่งทอ / เทคโนโลยีแฟชั่นและเครื่องแต่งกาย",
+    "major_detail": "แฟชั่นและสิ่งทอ (ปวช.) / เทคโนโลยีแฟชั่นและเครื่องแต่งกาย (ปวส.)",
+    "gpa": 2.45,
+    "school_original": "หวัวเฉียว",
+    "school_standardized": "โรงเรียนหัวเฉียว",
+    "phone_student": "0926320201",
+    "phone_guardian": "0800740669",
+    "source": "แบบแจ้งความประสงค์ฯ",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 148,
+    "id_card": "1539901014291",
+    "prefix": "นางสาว",
+    "firstname": "กัญญ์รวรากร",
+    "lastname": "ท่าน้ำ",
+    "fullname": "กัญญ์รวรากร ท่าน้ำ",
+    "gender": "หญิง",
+    "level": "ปวส.",
+    "major": "การจัดการดูแลผู้สูงอายุ",
+    "major_detail": "การจัดการดูแลผู้สูงอายุ ระบบทวิภาคี (ปวส.)",
+    "gpa": 3.14,
+    "school_original": "เมืองด้งวิทยา",
+    "school_standardized": "โรงเรียนเมืองด้งวิทยา",
+    "phone_student": "0987298087",
+    "phone_guardian": "0808483604",
+    "source": "แบบแจ้งความประสงค์ฯ",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 149,
+    "id_card": "1539901031731",
+    "prefix": "นางสาว",
+    "firstname": "จิราภัทร",
+    "lastname": "ทองนัน",
+    "fullname": "จิราภัทร ทองนัน",
+    "gender": "หญิง",
+    "level": "ปวส.",
+    "major": "การจัดการดูแลผู้สูงอายุ",
+    "major_detail": "การจัดการดูแลผู้สูงอายุ ระบบทวิภาคี (ปวส.)",
+    "gpa": 3.14,
+    "school_original": "เมืองด้งวิทยา",
+    "school_standardized": "โรงเรียนเมืองด้งวิทยา",
+    "phone_student": "0612816279",
+    "phone_guardian": "0889805339",
+    "source": "แบบแจ้งความประสงค์ฯ",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 150,
     "id_card": "1539300029375",
     "prefix": "นางสาว",
     "firstname": "ชนม์นิภา",
@@ -2216,10 +2997,10 @@
     "phone_guardian": "0800382782",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 111
+    "anomaly_detail": ""
   },
   {
+    "id": 151,
     "id_card": "1200901530138",
     "prefix": "นางสาว",
     "firstname": "วรวรรณ",
@@ -2236,10 +3017,10 @@
     "phone_guardian": "",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 112
+    "anomaly_detail": ""
   },
   {
+    "id": 152,
     "id_card": "1489900567123",
     "prefix": "นางสาว",
     "firstname": "กรชวัล",
@@ -2256,10 +3037,10 @@
     "phone_guardian": "0623012519",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 113
+    "anomaly_detail": ""
   },
   {
+    "id": 153,
     "id_card": "1739902375571",
     "prefix": "นางสาว",
     "firstname": "ธันย์ชนก",
@@ -2276,10 +3057,50 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 114
+    "anomaly_detail": ""
   },
   {
+    "id": 154,
+    "id_card": "1118600039794",
+    "prefix": "นางสาว",
+    "firstname": "พิชชาภา",
+    "lastname": "นินเป้า",
+    "fullname": "พิชชาภา นินเป้า",
+    "gender": "หญิง",
+    "level": "ปวส.",
+    "major": "การจัดการสำนักงานดิจิทัล",
+    "major_detail": "การจัดการสำนักงานดิจิทัล (ปวช. / ปวส.)",
+    "gpa": 3.01,
+    "school_original": "นํ้าปาดชนูปถัมภ์",
+    "school_standardized": "โรงเรียนน้ำปาดชนูปถัมภ์",
+    "phone_student": "0951954021",
+    "phone_guardian": "0616399678",
+    "source": "แบบแจ้งความประสงค์ฯ",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 155,
+    "id_card": "1539900992605",
+    "prefix": "นางสาว",
+    "firstname": "ภัชรา",
+    "lastname": "บรรลือ",
+    "fullname": "ภัชรา บรรลือ",
+    "gender": "หญิง",
+    "level": "ปวส.",
+    "major": "การจัดการสำนักงานดิจิทัล",
+    "major_detail": "การจัดการสำนักงานดิจิทัล (ปวช. / ปวส.)",
+    "gpa": 2.62,
+    "school_original": "น้ำปาดชนูปถัมภ์",
+    "school_standardized": "โรงเรียนน้ำปาดชนูปถัมภ์",
+    "phone_student": "0839393689",
+    "phone_guardian": "0933154282",
+    "source": "แบบแจ้งความประสงค์ฯ",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 156,
     "id_card": "1539900922984",
     "prefix": "นางสาว",
     "firstname": "ณัฐชญา",
@@ -2291,15 +3112,15 @@
     "major_detail": "การตลาด ระบบปกติ/ทวิภาคี (ปวช. / ปวส.)",
     "gpa": 3.18,
     "school_original": "สกร อุตรดิตถ์",
-    "school_standardized": "ศูนย์การเรียนรู้ระดับอำเภอเมืองอุตรดิตถ์ (สกร.อุตรดิตถ์)",
+    "school_standardized": "ศูนย์ส่งเสริมการเรียนรู้ระดับอำเภอเมืองอุตรดิตถ์ (สกร.อุตรดิตถ์)",
     "phone_student": "0924511649",
     "phone_guardian": "0924511649",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": true,
-    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ระบบคัดเลือกข้อมูลที่ส่งครั้งล่าสุดเมื่อ 23/11/2026, 15:28:27)",
-    "id": 115
+    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ระบบคัดเลือกข้อมูลที่ส่งครั้งล่าสุดเมื่อ 23/11/2026, 15:28:27)"
   },
   {
+    "id": 157,
     "id_card": "",
     "prefix": "นางสาว",
     "firstname": "นันทนา",
@@ -2316,10 +3137,50 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": true,
-    "anomaly_detail": "ไม่ระบุเลขประจำตัวประชาชน (ต้นสังกัดไม่กรอกมา)",
-    "id": 116
+    "anomaly_detail": "ไม่ระบุเลขประจำตัวประชาชน (ต้นสังกัดไม่กรอกมา)"
   },
   {
+    "id": 158,
+    "id_card": "1539300029758",
+    "prefix": "นางสาว",
+    "firstname": "ปริญญา",
+    "lastname": "สวนบ่อแร่",
+    "fullname": "ปริญญา สวนบ่อแร่",
+    "gender": "หญิง",
+    "level": "ปวส.",
+    "major": "การตลาด",
+    "major_detail": "การตลาด ระบบปกติ/ทวิภาคี (ปวช. / ปวส.)",
+    "gpa": 3.02,
+    "school_original": "วิทยาลัยอาชีวะศึกษาอุตรดิตถ์",
+    "school_standardized": "วิทยาลัยอาชีวศึกษาอุตรดิตถ์",
+    "phone_student": "0963500282",
+    "phone_guardian": "0810460787",
+    "source": "แบบแจ้งความประสงค์ฯ",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 159,
+    "id_card": "1309903638758",
+    "prefix": "นางสาว",
+    "firstname": "รัตนาพร",
+    "lastname": "ประมุทา",
+    "fullname": "รัตนาพร ประมุทา",
+    "gender": "หญิง",
+    "level": "ปวส.",
+    "major": "การตลาด",
+    "major_detail": "การตลาด ระบบทวิภาคี (จบ ปวช. ทุกสาขา / ม.6)",
+    "gpa": 3.56,
+    "school_original": "ทองแสนขันวิทยา",
+    "school_standardized": "โรงเรียนทองแสนขันวิทยา",
+    "phone_student": "",
+    "phone_guardian": "",
+    "source": "00-รวม-file70",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 160,
     "id_card": "1104400055318",
     "prefix": "นางสาว",
     "firstname": "รุ่งทิวา",
@@ -2336,10 +3197,10 @@
     "phone_guardian": "0939586595",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 117
+    "anomaly_detail": ""
   },
   {
+    "id": 161,
     "id_card": "1649000034011",
     "prefix": "นางสาว",
     "firstname": "ลภาภัทร",
@@ -2356,10 +3217,10 @@
     "phone_guardian": "0820918022",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 118
+    "anomaly_detail": ""
   },
   {
+    "id": 162,
     "id_card": "1719900752432",
     "prefix": "นางสาว",
     "firstname": "สุกัญญา",
@@ -2376,10 +3237,50 @@
     "phone_guardian": "0929517102",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 119
+    "anomaly_detail": ""
   },
   {
+    "id": 163,
+    "id_card": "1101100293369",
+    "prefix": "นางสาว",
+    "firstname": "ขวัญทิพย์",
+    "lastname": "วงษ์หวาด",
+    "fullname": "ขวัญทิพย์ วงษ์หวาด",
+    "gender": "หญิง",
+    "level": "ปวส.",
+    "major": "การท่องเที่ยว",
+    "major_detail": "การท่องเที่ยว (ปวช. / ปวส.)",
+    "gpa": 3.68,
+    "school_original": "วิทยาลัยเทคนิคตราด",
+    "school_standardized": "วิทยาลัยเทคนิคตราด",
+    "phone_student": "0954604214",
+    "phone_guardian": "0831130414",
+    "source": "แบบแจ้งความประสงค์ฯ",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 164,
+    "id_card": "1539900816203",
+    "prefix": "นางสาว",
+    "firstname": "กัญญพัชร",
+    "lastname": "น้อยนาค",
+    "fullname": "กัญญพัชร น้อยนาค",
+    "gender": "หญิง",
+    "level": "ปวส.",
+    "major": "การบัญชี",
+    "major_detail": "การบัญชี (ปวช. / ปวส.)",
+    "gpa": 3.71,
+    "school_original": "องค์การบริหารส่วนจังหวัดอุตรดิตถ์",
+    "school_standardized": "โรงเรียนองค์การบริหารส่วนจังหวัดอุตรดิตถ์",
+    "phone_student": "0965344823",
+    "phone_guardian": "0638349095",
+    "source": "แบบแจ้งความประสงค์ฯ",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 165,
     "id_card": "1539901016677",
     "prefix": "นางสาว",
     "firstname": "ทิพย์ผกาวรรณ",
@@ -2388,7 +3289,7 @@
     "gender": "หญิง",
     "level": "ปวส.",
     "major": "การบัญชี",
-    "major_detail": "การบัญชี (ปวช. / ปวส.)",
+    "major_detail": "การบัญชี ระบบปกติ (จบ ม.6/ปวช.ต่างสาขา)",
     "gpa": 3.19,
     "school_original": "เตรียมอุดมศึกษาน้อมเกล้า อุตรดิตถ์",
     "school_standardized": "โรงเรียนเตรียมอุดมศึกษาน้อมเกล้า อุตรดิตถ์",
@@ -2396,10 +3297,30 @@
     "phone_guardian": "0960363033",
     "source": "ทั้ง 2 ไฟล์",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 120
+    "anomaly_detail": ""
   },
   {
+    "id": 166,
+    "id_card": "1539901029302",
+    "prefix": "นางสาว",
+    "firstname": "ทิพย์เกสร",
+    "lastname": "คำแร่",
+    "fullname": "ทิพย์เกสร คำแร่",
+    "gender": "หญิง",
+    "level": "ปวส.",
+    "major": "การบัญชี",
+    "major_detail": "การบัญชี ระบบปกติ (จบ ม.6/ปวช.ต่างสาขา)",
+    "gpa": 3.4,
+    "school_original": "ทองแสนขันวิทยา",
+    "school_standardized": "โรงเรียนทองแสนขันวิทยา",
+    "phone_student": "",
+    "phone_guardian": "",
+    "source": "00-รวม-file70",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 167,
     "id_card": "1539100013190",
     "prefix": "นาย",
     "firstname": "ธนศิลป์",
@@ -2408,7 +3329,7 @@
     "gender": "ชาย",
     "level": "ปวส.",
     "major": "การบัญชี",
-    "major_detail": "การบัญชี (ปวช. / ปวส.)",
+    "major_detail": "ปวส. การบัญชี ระบบปกติ (จบ ม.6/ปวช.ต่างสาขา)",
     "gpa": 3.69,
     "school_original": "น้ำปาดชนูปถัมภ์",
     "school_standardized": "โรงเรียนน้ำปาดชนูปถัมภ์",
@@ -2416,10 +3337,50 @@
     "phone_guardian": "0656457249",
     "source": "ทั้ง 2 ไฟล์",
     "has_anomaly": true,
-    "anomaly_detail": "ในไฟล์ 00-รวม ไม่ได้ระบุเลขบัตร (ระบบกู้คืน 13 หลักจากแบบฟอร์มออนไลน์ให้สมบูรณ์)",
-    "id": 121
+    "anomaly_detail": "ในไฟล์รวมไม่ระบุเลขบัตร (กู้คืนเลข 13 หลักจากแบบฟอร์ม: 1539100013190)"
   },
   {
+    "id": 168,
+    "id_card": "1530701162701",
+    "prefix": "นางสาว",
+    "firstname": "ธัญญพร",
+    "lastname": "ทองอ่อง",
+    "fullname": "ธัญญพร ทองอ่อง",
+    "gender": "หญิง",
+    "level": "ปวส.",
+    "major": "การบัญชี",
+    "major_detail": "การบัญชี ระบบปกติ (จบ ม.6/ปวช.ต่างสาขา)",
+    "gpa": 2.64,
+    "school_original": "พิชัย",
+    "school_standardized": "โรงเรียนพิชัย",
+    "phone_student": "",
+    "phone_guardian": "",
+    "source": "00-รวม-file70",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 169,
+    "id_card": "1749901216941",
+    "prefix": "นางสาว",
+    "firstname": "นวพร",
+    "lastname": "อ่อนชมภู",
+    "fullname": "นวพร อ่อนชมภู",
+    "gender": "หญิง",
+    "level": "ปวส.",
+    "major": "การบัญชี",
+    "major_detail": "การบัญชี ระบบปกติ (จบ ม.6/ปวช.ต่างสาขา)",
+    "gpa": 3.4,
+    "school_original": "พิชัย",
+    "school_standardized": "โรงเรียนพิชัย",
+    "phone_student": "",
+    "phone_guardian": "",
+    "source": "00-รวม-file70",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 170,
     "id_card": "1729900802235",
     "prefix": "นางสาว",
     "firstname": "วนิดา",
@@ -2428,7 +3389,7 @@
     "gender": "หญิง",
     "level": "ปวส.",
     "major": "การบัญชี",
-    "major_detail": "การบัญชี (ปวช. / ปวส.)",
+    "major_detail": "การบัญชี ระบบปกติ (จบ ม.6/ปวช.ต่างสาขา)",
     "gpa": 3.41,
     "school_original": "เตรียมอุดมศึกษาน้อมเกล้า อุตรดิตถ์",
     "school_standardized": "โรงเรียนเตรียมอุดมศึกษาน้อมเกล้า อุตรดิตถ์",
@@ -2436,10 +3397,10 @@
     "phone_guardian": "0833167453",
     "source": "ทั้ง 2 ไฟล์",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 122
+    "anomaly_detail": ""
   },
   {
+    "id": 171,
     "id_card": "1539900925088",
     "prefix": "นางสาว",
     "firstname": "วัฒนวดี",
@@ -2456,10 +3417,10 @@
     "phone_guardian": "0820257738",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 123
+    "anomaly_detail": ""
   },
   {
+    "id": 172,
     "id_card": "1640701242101",
     "prefix": "นางสาว",
     "firstname": "วิชญาพร",
@@ -2476,10 +3437,30 @@
     "phone_guardian": "0896342588",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 124
+    "anomaly_detail": ""
   },
   {
+    "id": 173,
+    "id_card": "1539901040047",
+    "prefix": "นางสาว",
+    "firstname": "ศุภักษร",
+    "lastname": "ขัดเกลา",
+    "fullname": "ศุภักษร ขัดเกลา",
+    "gender": "หญิง",
+    "level": "ปวส.",
+    "major": "การบัญชี",
+    "major_detail": "การบัญชี ระบบปกติ (จบ ม.6/ปวช.ต่างสาขา)",
+    "gpa": 3.69,
+    "school_original": "ทองแสนขันวิทยา",
+    "school_standardized": "โรงเรียนทองแสนขันวิทยา",
+    "phone_student": "",
+    "phone_guardian": "",
+    "source": "00-รวม-file70",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 174,
     "id_card": "",
     "prefix": "นางสาว",
     "firstname": "อณัศยา",
@@ -2496,10 +3477,110 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": true,
-    "anomaly_detail": "ไม่ระบุเลขประจำตัวประชาชน (ต้นสังกัดไม่กรอกมา)",
-    "id": 125
+    "anomaly_detail": "ไม่ระบุเลขประจำตัวประชาชน (ต้นสังกัดไม่กรอกมา)"
   },
   {
+    "id": 175,
+    "id_card": "1539901024238",
+    "prefix": "นางสาว",
+    "firstname": "อภิชญา",
+    "lastname": "ยอดญาณะ",
+    "fullname": "อภิชญา ยอดญาณะ",
+    "gender": "หญิง",
+    "level": "ปวส.",
+    "major": "การบัญชี",
+    "major_detail": "การบัญชี ระบบปกติ (จบ ม.6/ปวช.ต่างสาขา)",
+    "gpa": 3.28,
+    "school_original": "ทองแสนขันวิทยา",
+    "school_standardized": "โรงเรียนทองแสนขันวิทยา",
+    "phone_student": "",
+    "phone_guardian": "",
+    "source": "00-รวม-file70",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 176,
+    "id_card": "1479300097223",
+    "prefix": "นางสาว",
+    "firstname": "ชาลินี",
+    "lastname": "จำปาดี",
+    "fullname": "ชาลินี จำปาดี",
+    "gender": "หญิง",
+    "level": "ปวส.",
+    "major": "การโรงแรม",
+    "major_detail": "การโรงแรม ระบบทวิภาคี (ปวช. / ปวส.)",
+    "gpa": 3.23,
+    "school_original": "น้ำปาดชนูปถัมภ์",
+    "school_standardized": "โรงเรียนน้ำปาดชนูปถัมภ์",
+    "phone_student": "0877306968",
+    "phone_guardian": "0877365737",
+    "source": "แบบแจ้งความประสงค์ฯ",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 177,
+    "id_card": "1539100013106",
+    "prefix": "นางสาว",
+    "firstname": "สุทัตตา",
+    "lastname": "ทองชมภู",
+    "fullname": "สุทัตตา ทองชมภู",
+    "gender": "หญิง",
+    "level": "ปวส.",
+    "major": "การโรงแรม",
+    "major_detail": "การโรงแรม ระบบทวิภาคี (ปวช. / ปวส.)",
+    "gpa": 3.3,
+    "school_original": "น้ำปาดชนูปถัมภ์",
+    "school_standardized": "โรงเรียนน้ำปาดชนูปถัมภ์",
+    "phone_student": "0910752529",
+    "phone_guardian": "0889129508",
+    "source": "แบบแจ้งความประสงค์ฯ",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 178,
+    "id_card": "1649000033562",
+    "prefix": "นางสาว",
+    "firstname": "สุพิชชา",
+    "lastname": "หว่างพันธ์",
+    "fullname": "สุพิชชา หว่างพันธ์",
+    "gender": "หญิง",
+    "level": "ปวส.",
+    "major": "การโรงแรม",
+    "major_detail": "การโรงแรม ระบบทวิภาคี  (จบ ปวช. ทุกสาขา / ม.6)",
+    "gpa": 2.62,
+    "school_original": "เมืองเชลียง",
+    "school_standardized": "โรงเรียนเมืองเชลียง",
+    "phone_student": "",
+    "phone_guardian": "",
+    "source": "00-รวม-file70",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 179,
+    "id_card": "1279800260222",
+    "prefix": "นางสาว",
+    "firstname": "ชนิสรา",
+    "lastname": "ยศพังเทียม",
+    "fullname": "ชนิสรา ยศพังเทียม",
+    "gender": "หญิง",
+    "level": "ปวส.",
+    "major": "ดิจิทัลกราฟิก",
+    "major_detail": "ดิจิทัลกราฟิก (ปวช. / ปวส.)",
+    "gpa": 3.18,
+    "school_original": "อรัญประเทศ",
+    "school_standardized": "โรงเรียนอรัญประเทศ",
+    "phone_student": "0980214811",
+    "phone_guardian": "0613822258",
+    "source": "แบบแจ้งความประสงค์ฯ",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 180,
     "id_card": "1539900877717",
     "prefix": "นาย",
     "firstname": "ณัชชานน",
@@ -2516,10 +3597,10 @@
     "phone_guardian": "0649366299",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 126
+    "anomaly_detail": ""
   },
   {
+    "id": 181,
     "id_card": "1539901031641",
     "prefix": "นางสาว",
     "firstname": "ธันย์ชนก",
@@ -2536,10 +3617,30 @@
     "phone_guardian": "0933041056",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 127
+    "anomaly_detail": ""
   },
   {
+    "id": 182,
+    "id_card": "1250101708391",
+    "prefix": "นางสาว",
+    "firstname": "ปิยะธิดา",
+    "lastname": "จันทร์แก้ว",
+    "fullname": "ปิยะธิดา จันทร์แก้ว",
+    "gender": "หญิง",
+    "level": "ปวส.",
+    "major": "ดิจิทัลกราฟิก",
+    "major_detail": "ดิจิทัลกราฟิก ระบบปกติ (จบ ปวช. ทุกสาขา / ม.6)",
+    "gpa": 3.29,
+    "school_original": "อุตรดิตถ์ดรุณี",
+    "school_standardized": "โรงเรียนอุตรดิตถ์ดรุณี",
+    "phone_student": "",
+    "phone_guardian": "",
+    "source": "00-รวม-file70",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 183,
     "id_card": "1539900965217",
     "prefix": "นางสาว",
     "firstname": "อภิญญา",
@@ -2556,10 +3657,10 @@
     "phone_guardian": "0875269441",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 128
+    "anomaly_detail": ""
   },
   {
+    "id": 184,
     "id_card": "1539901024866",
     "prefix": "นางสาว",
     "firstname": "ธนกมล",
@@ -2576,10 +3677,10 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 129
+    "anomaly_detail": ""
   },
   {
+    "id": 185,
     "id_card": "1649000034399",
     "prefix": "นางสาว",
     "firstname": "พัชทิตา",
@@ -2596,10 +3697,10 @@
     "phone_guardian": "0959511344",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 130
+    "anomaly_detail": ""
   },
   {
+    "id": 186,
     "id_card": "1730701030617",
     "prefix": "นางสาว",
     "firstname": "เนตรนภา",
@@ -2616,10 +3717,30 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 131
+    "anomaly_detail": ""
   },
   {
+    "id": 187,
+    "id_card": "1539901137181",
+    "prefix": "นางสาว",
+    "firstname": "ปิยธิดา",
+    "lastname": "ภู่ดัด",
+    "fullname": "ปิยธิดา ภู่ดัด",
+    "gender": "หญิง",
+    "level": "ปวส.",
+    "major": "อาหารและโภชนาการ",
+    "major_detail": "อาหารและโภชนาการ (ปวช. / ปวส.)",
+    "gpa": 2.35,
+    "school_original": "พิชัย",
+    "school_standardized": "โรงเรียนพิชัย",
+    "phone_student": "0800817217",
+    "phone_guardian": "0850940443",
+    "source": "แบบแจ้งความประสงค์ฯ",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 188,
     "id_card": "1648900093439",
     "prefix": "นาย",
     "firstname": "ภาคิน",
@@ -2636,10 +3757,50 @@
     "phone_guardian": "0970768325",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 132
+    "anomaly_detail": ""
   },
   {
+    "id": 189,
+    "id_card": "1539900902657",
+    "prefix": "นางสาว",
+    "firstname": "วชิราภรณ์",
+    "lastname": "ดำรงค์กุล",
+    "fullname": "วชิราภรณ์ ดำรงค์กุล",
+    "gender": "หญิง",
+    "level": "ปวส.",
+    "major": "อาหารและโภชนาการ",
+    "major_detail": "อาหารและโภชนาการ (ปวช. / ปวส.)",
+    "gpa": 2.22,
+    "school_original": "วิทยาลัยอาชีวะศึกษาอุตรดิตถ์",
+    "school_standardized": "วิทยาลัยอาชีวศึกษาอุตรดิตถ์",
+    "phone_student": "0654362974",
+    "phone_guardian": "0817865999",
+    "source": "แบบแจ้งความประสงค์ฯ",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 190,
+    "id_card": "1139400037314",
+    "prefix": "นางสาว",
+    "firstname": "ศิริวรรณ",
+    "lastname": "คำเด่นเหล็ก",
+    "fullname": "ศิริวรรณ คำเด่นเหล็ก",
+    "gender": "หญิง",
+    "level": "ปวส.",
+    "major": "อาหารและโภชนาการ",
+    "major_detail": "อาหารและโภชนาการ (ปวช. / ปวส.)",
+    "gpa": 2.46,
+    "school_original": "น้ำปาดชนูปถัมภ์",
+    "school_standardized": "โรงเรียนน้ำปาดชนูปถัมภ์",
+    "phone_student": "0954731760",
+    "phone_guardian": "0966658962",
+    "source": "แบบแจ้งความประสงค์ฯ",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 191,
     "id_card": "1539901011900",
     "prefix": "นางสาว",
     "firstname": "สุนิษา",
@@ -2656,10 +3817,10 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 133
+    "anomaly_detail": ""
   },
   {
+    "id": 192,
     "id_card": "1549100038460",
     "prefix": "นาย",
     "firstname": "สุรเชษฐ์",
@@ -2676,10 +3837,30 @@
     "phone_guardian": "0654467110",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 134
+    "anomaly_detail": ""
   },
   {
+    "id": 193,
+    "id_card": "1539901016821",
+    "prefix": "นางสาว",
+    "firstname": "กันยาพร",
+    "lastname": "สอนนิล",
+    "fullname": "กันยาพร สอนนิล",
+    "gender": "หญิง",
+    "level": "ปวส.",
+    "major": "เทคโนโลยีธุรกิจดิจิทัล",
+    "major_detail": "เทคโนโลยีธุรกิจดิจิทัล (ปวช. / ปวส.)",
+    "gpa": 3.67,
+    "school_original": "อุตรดิตถ์",
+    "school_standardized": "โรงเรียนอุตรดิตถ์",
+    "phone_student": "0882857537",
+    "phone_guardian": "0887590472",
+    "source": "แบบแจ้งความประสงค์ฯ",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 194,
     "id_card": "1100704064232",
     "prefix": "นางสาว",
     "firstname": "ขวัญชุกานต์",
@@ -2696,10 +3877,10 @@
     "phone_guardian": "0997943235",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 135
+    "anomaly_detail": ""
   },
   {
+    "id": 195,
     "id_card": "1539100013602",
     "prefix": "นางสาว",
     "firstname": "ชัชชุอร",
@@ -2716,10 +3897,10 @@
     "phone_guardian": "0844250949",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 136
+    "anomaly_detail": ""
   },
   {
+    "id": 196,
     "id_card": "1539300029456",
     "prefix": "นาย",
     "firstname": "ฐิติพงษ์",
@@ -2736,10 +3917,10 @@
     "phone_guardian": "0953375240",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 137
+    "anomaly_detail": ""
   },
   {
+    "id": 197,
     "id_card": "1869900705379",
     "prefix": "นางสาว",
     "firstname": "ธิดารัตน์",
@@ -2756,10 +3937,10 @@
     "phone_guardian": "",
     "source": "00-รวม-file70",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 138
+    "anomaly_detail": ""
   },
   {
+    "id": 198,
     "id_card": "1104500072087",
     "prefix": "นางสาว",
     "firstname": "ภารดี",
@@ -2775,11 +3956,11 @@
     "phone_student": "0882718683",
     "phone_guardian": "0809449734",
     "source": "แบบแจ้งความประสงค์ฯ",
-    "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 139
+    "has_anomaly": true,
+    "anomaly_detail": "ส่งรอบล่าสุดเลขบัตรตกเหลือ 12 หลัก (กู้คืนเลข 13 หลักจากรอบแรก: 1104500072087); ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ระบบคัดเลือกข้อมูลที่ส่งครั้งล่าสุดเมื่อ 30/11/2026, 12:46:48)"
   },
   {
+    "id": 199,
     "id_card": "1539901034497",
     "prefix": "นาย",
     "firstname": "ภูสิทธิ์",
@@ -2788,7 +3969,7 @@
     "gender": "ชาย",
     "level": "ปวส.",
     "major": "เทคโนโลยีธุรกิจดิจิทัล",
-    "major_detail": "เทคโนโลยีธุรกิจดิจิทัล (ปวช. / ปวส.)",
+    "major_detail": "เทคโนโลยีธุรกิจดิจิทัล ระบบปกติ (จบ ม.6/ปวช.ต่างสาขา)",
     "gpa": 3.16,
     "school_original": "เตรียมอุดมศึกษาน้อมเกล้า อุตรดิตถ์",
     "school_standardized": "โรงเรียนเตรียมอุดมศึกษาน้อมเกล้า อุตรดิตถ์",
@@ -2796,10 +3977,30 @@
     "phone_guardian": "0890003447",
     "source": "ทั้ง 2 ไฟล์",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 140
+    "anomaly_detail": ""
   },
   {
+    "id": 200,
+    "id_card": "1539901019421",
+    "prefix": "นางสาว",
+    "firstname": "วรวลัญช์",
+    "lastname": "อินทะจักร์",
+    "fullname": "วรวลัญช์ อินทะจักร์",
+    "gender": "หญิง",
+    "level": "ปวส.",
+    "major": "เทคโนโลยีธุรกิจดิจิทัล",
+    "major_detail": "เทคโนโลยีธุรกิจดิจิทัล ระบบปกติ (จบ ม.6/ปวช.ต่างสาขา)",
+    "gpa": 2.93,
+    "school_original": "อุตรดิตถ์ดรุณี",
+    "school_standardized": "โรงเรียนอุตรดิตถ์ดรุณี",
+    "phone_student": "",
+    "phone_guardian": "",
+    "source": "00-รวม-file70",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 201,
     "id_card": "1149901064322",
     "prefix": "นางสาว",
     "firstname": "ศศิภา",
@@ -2816,10 +4017,30 @@
     "phone_guardian": "0834854156",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 141
+    "anomaly_detail": ""
   },
   {
+    "id": 202,
+    "id_card": "1539901039502",
+    "prefix": "นางสาว",
+    "firstname": "ศิริภรณ์",
+    "lastname": "อุ่นเจริญ",
+    "fullname": "ศิริภรณ์ อุ่นเจริญ",
+    "gender": "หญิง",
+    "level": "ปวส.",
+    "major": "เทคโนโลยีธุรกิจดิจิทัล",
+    "major_detail": "เทคโนโลยีธุรกิจดิจิทัล ระบบปกติ (จบ ม.6/ปวช.ต่างสาขา)",
+    "gpa": 3.25,
+    "school_original": "อุตรดิตถ์ดรุณี",
+    "school_standardized": "โรงเรียนอุตรดิตถ์ดรุณี",
+    "phone_student": "",
+    "phone_guardian": "",
+    "source": "00-รวม-file70",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 203,
     "id_card": "1530800121299",
     "prefix": "นางสาว",
     "firstname": "ศิริวรรณ",
@@ -2836,10 +4057,10 @@
     "phone_guardian": "0613105527",
     "source": "แบบแจ้งความประสงค์ฯ",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 142
+    "anomaly_detail": ""
   },
   {
+    "id": 204,
     "id_card": "1539901043135",
     "prefix": "นาย",
     "firstname": "เกษมศักดิ์",
@@ -2848,7 +4069,7 @@
     "gender": "ชาย",
     "level": "ปวส.",
     "major": "เทคโนโลยีธุรกิจดิจิทัล",
-    "major_detail": "เทคโนโลยีธุรกิจดิจิทัล (ปวช. / ปวส.)",
+    "major_detail": "เทคโนโลยีธุรกิจดิจิทัล ระบบปกติ (จบ ม.6/ปวช.ต่างสาขา)",
     "gpa": 2.22,
     "school_original": "เตรียมอุดมศึกษาน้อมเกล้า อุตรดิตถ์",
     "school_standardized": "โรงเรียนเตรียมอุดมศึกษาน้อมเกล้า อุตรดิตถ์",
@@ -2856,7 +4077,6 @@
     "phone_guardian": "0869837314",
     "source": "ทั้ง 2 ไฟล์",
     "has_anomaly": false,
-    "anomaly_detail": "",
-    "id": 143
+    "anomaly_detail": ""
   }
 ]
