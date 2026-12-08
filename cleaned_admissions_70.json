@@ -1,6 +1,26 @@
 [
   {
     "id": 1,
+    "id_card": "1200901530138",
+    "prefix": "นางสาว",
+    "firstname": "วรวรรณ",
+    "lastname": "เเก้วน้อย",
+    "fullname": "วรวรรณ เเก้วน้อย",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "การจัดการดูแลผู้สูงอายุ",
+    "major_detail": "การจัดการดูแลผู้สูงอายุ ระบบทวิภาคี (ปวส.)",
+    "gpa": 3.23,
+    "school_original": "ดาราพิทยาคม",
+    "school_standardized": "โรงเรียนดาราพิทยาคม",
+    "phone_student": "0952058768",
+    "phone_guardian": "0969757971",
+    "source": "แบบแจ้ง70",
+    "has_anomaly": true,
+    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ยึดข้อมูลล่าสุดเมื่อ 4/12/2026, 18:15:43); เปลี่ยนระดับชั้นในการส่งรอบล่าสุด; เลือกระดับ ปวช. ในสาขาที่เปิดรับเฉพาะ ปวส."
+  },
+  {
+    "id": 2,
     "id_card": "1539901137571",
     "prefix": "นางสาว",
     "firstname": "ณัฐชา",
@@ -15,12 +35,12 @@
     "school_standardized": "โรงเรียนบ้านสีเสียดบำรุง",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 2,
+    "id": 3,
     "id_card": "1102200328238",
     "prefix": "นางสาว",
     "firstname": "นรินทิพย์",
@@ -35,12 +55,12 @@
     "school_standardized": "โรงเรียนวัดพระฝาง",
     "phone_student": "0641476877",
     "phone_guardian": "0829340821",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 3,
+    "id": 4,
     "id_card": "1539300033992",
     "prefix": "นางสาว",
     "firstname": "ปาลิตา",
@@ -55,12 +75,12 @@
     "school_standardized": "โรงเรียนบ้านสีเสียดบำรุง",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 4,
+    "id": 5,
     "id_card": "1539901123431",
     "prefix": "นางสาว",
     "firstname": "อุดมลักษ์",
@@ -75,12 +95,12 @@
     "school_standardized": "โรงเรียนดาราพิทยาคม",
     "phone_student": "0838696971",
     "phone_guardian": "0828820425",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 5,
+    "id": 6,
     "id_card": "1539300035294",
     "prefix": "เด็กหญิง",
     "firstname": "ชนิภา",
@@ -95,12 +115,12 @@
     "school_standardized": "โรงเรียนท่าปลาประชาอุทิศ",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 6,
+    "id": 7,
     "id_card": "1539901103120",
     "prefix": "นางสาว",
     "firstname": "ญาณิศา",
@@ -120,7 +140,7 @@
     "anomaly_detail": ""
   },
   {
-    "id": 7,
+    "id": 8,
     "id_card": "1539901139370",
     "prefix": "นางสาว",
     "firstname": "ณัฏฐนิชา",
@@ -140,7 +160,7 @@
     "anomaly_detail": ""
   },
   {
-    "id": 8,
+    "id": 9,
     "id_card": "1869900805764",
     "prefix": "นางสาว",
     "firstname": "ธัญวรัตม์",
@@ -155,12 +175,12 @@
     "school_standardized": "โรงเรียนสวีวิทยา",
     "phone_student": "0946361437",
     "phone_guardian": "0629748182",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 9,
+    "id": 10,
     "id_card": "1539901117163",
     "prefix": "นางสาว",
     "firstname": "นภัสนันท์",
@@ -175,12 +195,12 @@
     "school_standardized": "โรงเรียนพิชัย",
     "phone_student": "0829299054",
     "phone_guardian": "0971494521",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 10,
+    "id": 11,
     "id_card": "1530701166545",
     "prefix": "นางสาว",
     "firstname": "นริศร",
@@ -189,18 +209,18 @@
     "gender": "หญิง",
     "level": "ปวช.",
     "major": "การตลาด",
-    "major_detail": "ปวช. การตลาด   (ระบบปกติ)",
+    "major_detail": "ปวช. การตลาด (ระบบปกติ)",
     "gpa": 3.85,
     "school_original": "บ้านนาอิซาง",
     "school_standardized": "โรงเรียนบ้านนาอิซาง",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 11,
+    "id": 12,
     "id_card": "1539901122221",
     "prefix": "นาย",
     "firstname": "ปฐมพร",
@@ -215,12 +235,12 @@
     "school_standardized": "โรงเรียนดาราพิทยาคม",
     "phone_student": "0957625301",
     "phone_guardian": "0962873863",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 12,
+    "id": 13,
     "id_card": "1509966889616",
     "prefix": "เด็กหญิง",
     "firstname": "ปริชญา",
@@ -235,12 +255,12 @@
     "school_standardized": "โรงเรียนท่าปลาประชาอุทิศ",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 13,
+    "id": 14,
     "id_card": "1539300034433",
     "prefix": "นางสาว",
     "firstname": "มาริษา",
@@ -255,12 +275,32 @@
     "school_standardized": "โรงเรียนท่าปลาประชาอุทิศ",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 14,
+    "id": 15,
+    "id_card": "1650101154723",
+    "prefix": "นาย",
+    "firstname": "ยุทธนันท์",
+    "lastname": "เอี่ยมโอน",
+    "fullname": "ยุทธนันท์ เอี่ยมโอน",
+    "gender": "ชาย",
+    "level": "ปวช.",
+    "major": "การตลาด",
+    "major_detail": "การตลาด ระบบปกติ/ทวิภาคี (ปวช. / ปวส.)",
+    "gpa": 2.26,
+    "school_original": "บ้านห้วยไคร้",
+    "school_standardized": "โรงเรียนบ้านห้วยไคร้",
+    "phone_student": "0988650063",
+    "phone_guardian": "0961142491",
+    "source": "แบบแจ้ง70",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 16,
     "id_card": "1539901135927",
     "prefix": "นาย",
     "firstname": "วุฒิพงษ์",
@@ -275,12 +315,12 @@
     "school_standardized": "โรงเรียนบ้านบ่อเบี้ย",
     "phone_student": "0644179378",
     "phone_guardian": "0612641629",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": true,
-    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ระบบคัดเลือกข้อมูลที่ส่งครั้งล่าสุดเมื่อ 3/12/2026, 10:13:56)"
+    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ยึดข้อมูลล่าสุดเมื่อ 3/12/2026, 10:13:56)"
   },
   {
-    "id": 15,
+    "id": 17,
     "id_card": "1139900702899",
     "prefix": "นางสาว",
     "firstname": "สุธาดา",
@@ -295,12 +335,12 @@
     "school_standardized": "โรงเรียนบ้านดงคู่",
     "phone_student": "0655512406",
     "phone_guardian": "0924026862",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 16,
+    "id": 18,
     "id_card": "1539901110479",
     "prefix": "นาย",
     "firstname": "สุรเชษฐ",
@@ -320,7 +360,7 @@
     "anomaly_detail": ""
   },
   {
-    "id": 17,
+    "id": 19,
     "id_card": "1539901137920",
     "prefix": "นางสาว",
     "firstname": "สุวภา",
@@ -335,12 +375,12 @@
     "school_standardized": "โรงเรียนด่านแม่คำมันพิทยาคม",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 18,
+    "id": 20,
     "id_card": "1539901143261",
     "prefix": "นางสาว",
     "firstname": "อริสรา",
@@ -360,7 +400,7 @@
     "anomaly_detail": ""
   },
   {
-    "id": 19,
+    "id": 21,
     "id_card": "1539901108831",
     "prefix": "นางสาว",
     "firstname": "แพรวา",
@@ -375,12 +415,12 @@
     "school_standardized": "โรงเรียนบ้านดงคู่",
     "phone_student": "0932133501",
     "phone_guardian": "0622719972",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 20,
+    "id": 22,
     "id_card": "1539901144896",
     "prefix": "นาย",
     "firstname": "ณัฎฐวี",
@@ -400,7 +440,7 @@
     "anomaly_detail": ""
   },
   {
-    "id": 21,
+    "id": 23,
     "id_card": "1539901132430",
     "prefix": "นางสาว",
     "firstname": "สุชาวดี",
@@ -420,7 +460,7 @@
     "anomaly_detail": ""
   },
   {
-    "id": 22,
+    "id": 24,
     "id_card": "1539901132294",
     "prefix": "นางสาว",
     "firstname": "กนกวรรณ",
@@ -435,12 +475,12 @@
     "school_standardized": "โรงเรียนบ้านวังปรากฏ (ประชานุกูล)",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 23,
+    "id": 25,
     "id_card": "1530701166987",
     "prefix": "นางสาว",
     "firstname": "กนกวรรณ",
@@ -455,12 +495,12 @@
     "school_standardized": "โรงเรียนพิชัย",
     "phone_student": "0955120445",
     "phone_guardian": "0908008185",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": true,
-    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ระบบคัดเลือกข้อมูลที่ส่งครั้งล่าสุดเมื่อ 9/11/2026, 17:14:40)"
+    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ยึดข้อมูลล่าสุดเมื่อ 9/11/2026, 17:14:40)"
   },
   {
-    "id": 24,
+    "id": 26,
     "id_card": "1533901128335",
     "prefix": "นางสาว",
     "firstname": "กมลพรรณ",
@@ -475,12 +515,12 @@
     "school_standardized": "โรงเรียนอุตรดิตถ์ดรุณี",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 25,
+    "id": 27,
     "id_card": "1479900956073",
     "prefix": "นางสาว",
     "firstname": "กัญญาพัชร",
@@ -495,12 +535,12 @@
     "school_standardized": "โรงเรียนนิคมสร้างตนเองลำน้ำน่านสงเคราะห์ 3",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 26,
+    "id": 28,
     "id_card": "1100401568625",
     "prefix": "นางสาว",
     "firstname": "กัญญารัตน์",
@@ -515,12 +555,12 @@
     "school_standardized": "โรงเรียนพิชัย",
     "phone_student": "0938805775",
     "phone_guardian": "0642751507",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 27,
+    "id": 29,
     "id_card": "1539300035057",
     "prefix": "นางสาว",
     "firstname": "กานต์พิชชา",
@@ -535,12 +575,12 @@
     "school_standardized": "โรงเรียนน้ำพร้าสามัคคี",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 28,
+    "id": 30,
     "id_card": "1539901143547",
     "prefix": "นางสาว",
     "firstname": "ขวัญฤดี",
@@ -555,12 +595,12 @@
     "school_standardized": "โรงเรียนอุตรดิตถ์ดรุณี",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 29,
+    "id": 31,
     "id_card": "1101000369878",
     "prefix": "นางสาว",
     "firstname": "จิรัญญา",
@@ -580,7 +620,7 @@
     "anomaly_detail": ""
   },
   {
-    "id": 30,
+    "id": 32,
     "id_card": "1539901124542",
     "prefix": "นางสาว",
     "firstname": "ชณิสรา",
@@ -600,7 +640,7 @@
     "anomaly_detail": ""
   },
   {
-    "id": 31,
+    "id": 33,
     "id_card": "1539300035251",
     "prefix": "นางสาว",
     "firstname": "ชนิภรณ์",
@@ -615,12 +655,12 @@
     "school_standardized": "โรงเรียนนิคมสร้างตนเองลำน้ำน่านสงเคราะห์ 3",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 32,
+    "id": 34,
     "id_card": "1539901143199",
     "prefix": "เด็กหญิง",
     "firstname": "ชบาทิพย์",
@@ -635,12 +675,12 @@
     "school_standardized": "โรงเรียนบ้านโคนพิทยา",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 33,
+    "id": 35,
     "id_card": "1539901122825",
     "prefix": "นางสาว",
     "firstname": "ฐิดาภา",
@@ -655,12 +695,12 @@
     "school_standardized": "โรงเรียนบ้านวังปรากฏ (ประชานุกูล)",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 34,
+    "id": 36,
     "id_card": "1539901124887",
     "prefix": "นางสาว",
     "firstname": "นันทกา",
@@ -675,12 +715,12 @@
     "school_standardized": "โรงเรียนอุตรดิตถ์ดรุณี",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 35,
+    "id": 37,
     "id_card": "1539300034492",
     "prefix": "นางสาว",
     "firstname": "นันทิตา",
@@ -700,7 +740,7 @@
     "anomaly_detail": ""
   },
   {
-    "id": 36,
+    "id": 38,
     "id_card": "1539901124101",
     "prefix": "นาย",
     "firstname": "ปกาศิต",
@@ -715,12 +755,12 @@
     "school_standardized": "โรงเรียนเจริญวิทยา",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 37,
+    "id": 39,
     "id_card": "1240401255120",
     "prefix": "นาย",
     "firstname": "พงศกร",
@@ -735,12 +775,12 @@
     "school_standardized": "โรงเรียนเจริญวิทยา",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 38,
+    "id": 40,
     "id_card": "1648900146575",
     "prefix": "นางสาว",
     "firstname": "พรทิพา",
@@ -755,12 +795,12 @@
     "school_standardized": "โรงเรียนบ้านหนองบัว",
     "phone_student": "0659232010",
     "phone_guardian": "0616689411",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": true,
-    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ระบบคัดเลือกข้อมูลที่ส่งครั้งล่าสุดเมื่อ 5/11/2026, 21:36:31)"
+    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ยึดข้อมูลล่าสุดเมื่อ 5/11/2026, 21:36:31)"
   },
   {
-    "id": 39,
+    "id": 41,
     "id_card": "1539901058779",
     "prefix": "นางสาว",
     "firstname": "พรนับพัน",
@@ -775,12 +815,12 @@
     "school_standardized": "โรงเรียนอุตรดิตถ์ดรุณี",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 40,
+    "id": 42,
     "id_card": "1539300034344",
     "prefix": "นางสาว",
     "firstname": "ภัทราพร",
@@ -795,12 +835,12 @@
     "school_standardized": "โรงเรียนน้ำพร้าสามัคคี",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 41,
+    "id": 43,
     "id_card": "1539901117473",
     "prefix": "นางสาว",
     "firstname": "มณฑกาญจน์",
@@ -815,12 +855,12 @@
     "school_standardized": "โรงเรียนเจริญวิทยา",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 42,
+    "id": 44,
     "id_card": "1539901115306",
     "prefix": "นางสาว",
     "firstname": "วราพร",
@@ -835,12 +875,12 @@
     "school_standardized": "โรงเรียนพิชัย",
     "phone_student": "0910258916",
     "phone_guardian": "0809307245",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": true,
-    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 3 ครั้ง (ระบบคัดเลือกข้อมูลที่ส่งครั้งล่าสุดเมื่อ 6/11/2026, 10:45:45)"
+    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 3 ครั้ง (ยึดข้อมูลล่าสุดเมื่อ 6/11/2026, 10:45:45)"
   },
   {
-    "id": 43,
+    "id": 45,
     "id_card": "1508500024449",
     "prefix": "นางสาว",
     "firstname": "วัลย์ระวี",
@@ -855,12 +895,12 @@
     "school_standardized": "โรงเรียนพร้าววิทยาคม",
     "phone_student": "0625518691",
     "phone_guardian": "0922492598",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 44,
+    "id": 46,
     "id_card": "1539901126511",
     "prefix": "นางสาว",
     "firstname": "วิภาดา",
@@ -875,12 +915,12 @@
     "school_standardized": "โรงเรียนพิชัย",
     "phone_student": "0807429906",
     "phone_guardian": "0655715510",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 45,
+    "id": 47,
     "id_card": "1200601498166",
     "prefix": "นางสาว",
     "firstname": "วิลาวรรณ",
@@ -895,12 +935,12 @@
     "school_standardized": "โรงเรียนอุตรดิตถ์ดรุณี",
     "phone_student": "0839437028",
     "phone_guardian": "0849563539",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 46,
+    "id": 48,
     "id_card": "1539901103740",
     "prefix": "นางสาว",
     "firstname": "ศศิวิมล",
@@ -915,12 +955,12 @@
     "school_standardized": "โรงเรียนอุตรดิตถ์ดรุณี",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 47,
+    "id": 49,
     "id_card": "1539901116744",
     "prefix": "นาย",
     "firstname": "สายไหม",
@@ -935,12 +975,12 @@
     "school_standardized": "โรงเรียนบ้านวังเบน (ภูธรอุปถัมภ์)",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 48,
+    "id": 50,
     "id_card": "1407700067290",
     "prefix": "นางสาว",
     "firstname": "สุกัญญา",
@@ -955,12 +995,12 @@
     "school_standardized": "โรงเรียนชุมชนบ้านวังหิน",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 49,
+    "id": 51,
     "id_card": "1530701167215",
     "prefix": "เด็กหญิง",
     "firstname": "อัญชัญ",
@@ -975,12 +1015,12 @@
     "school_standardized": "โรงเรียนบ้านโคนพิทยา",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 50,
+    "id": 52,
     "id_card": "2539901118704",
     "prefix": "นาย",
     "firstname": "เอกวัฒน์",
@@ -995,12 +1035,12 @@
     "school_standardized": "โรงเรียนน้ำพร้าสามัคคี",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 51,
+    "id": 53,
     "id_card": "1219901363205",
     "prefix": "นางสาว",
     "firstname": "รวินท์นิภา",
@@ -1015,12 +1055,32 @@
     "school_standardized": "โรงเรียนอุตรดิตถ์ดรุณี",
     "phone_student": "0639040413",
     "phone_guardian": "0613192651",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 52,
+    "id": 54,
+    "id_card": "1539901134076",
+    "prefix": "นางสาว",
+    "firstname": "อัญฑิมา",
+    "lastname": "มิ่งด่าง",
+    "fullname": "อัญฑิมา มิ่งด่าง",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "การออกแบบ",
+    "major_detail": "การออกแบบ (ปวช.)",
+    "gpa": 3.28,
+    "school_original": "บ้านห้วยไคร้",
+    "school_standardized": "โรงเรียนบ้านห้วยไคร้",
+    "phone_student": "0801319928",
+    "phone_guardian": "0624429309",
+    "source": "แบบแจ้ง70",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 55,
     "id_card": "1539901057616",
     "prefix": "นาย",
     "firstname": "เมธาสิทธิ์",
@@ -1035,12 +1095,12 @@
     "school_standardized": "โรงเรียนเซนต์เทเรซา",
     "phone_student": "0958051986",
     "phone_guardian": "0981020885",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 53,
+    "id": 56,
     "id_card": "1539901133908",
     "prefix": "นางสาว",
     "firstname": "กัญญาภัทร",
@@ -1055,12 +1115,12 @@
     "school_standardized": "โรงเรียนพิชัย",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 54,
+    "id": 57,
     "id_card": "1539901135072",
     "prefix": "นาย",
     "firstname": "กิตติศักดิ์",
@@ -1075,12 +1135,12 @@
     "school_standardized": "โรงเรียนหัวเฉียว",
     "phone_student": "0832409454",
     "phone_guardian": "0892673300",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 55,
+    "id": 58,
     "id_card": "1648900156341",
     "prefix": "นางสาว",
     "firstname": "จงรักษ์",
@@ -1095,12 +1155,12 @@
     "school_standardized": "โรงเรียนเจริญวิทยา",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 56,
+    "id": 59,
     "id_card": "1104200820631",
     "prefix": "นางสาว",
     "firstname": "จันทร์จิรา",
@@ -1115,12 +1175,32 @@
     "school_standardized": "โรงเรียนทองแสนขันวิทยา",
     "phone_student": "0956411157",
     "phone_guardian": "0956658765",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 57,
+    "id": 60,
+    "id_card": "1659902590422",
+    "prefix": "นางสาว",
+    "firstname": "จีดาพร",
+    "lastname": "เวทมะโน",
+    "fullname": "จีดาพร เวทมะโน",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "การโรงแรม",
+    "major_detail": "การโรงแรม ระบบทวิภาคี (ปวช. / ปวส.)",
+    "gpa": 2.84,
+    "school_original": "วิทยาลัยเทคนิคอุตรดิตถ์",
+    "school_standardized": "วิทยาลัยเทคนิคอุตรดิตถ์",
+    "phone_student": "0654652579",
+    "phone_guardian": "",
+    "source": "แบบแจ้ง70",
+    "has_anomaly": true,
+    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ยึดข้อมูลล่าสุดเมื่อ 4/12/2026, 13:51:16)"
+  },
+  {
+    "id": 61,
     "id_card": "1770401358048",
     "prefix": "นางสาว",
     "firstname": "ชนัญธิดา",
@@ -1135,12 +1215,12 @@
     "school_standardized": "โรงเรียนบางสะพานวิทยา",
     "phone_student": "0800258150",
     "phone_guardian": "0928748459",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 58,
+    "id": 62,
     "id_card": "1608800045831",
     "prefix": "นาย",
     "firstname": "ต้นกล้า",
@@ -1155,12 +1235,12 @@
     "school_standardized": "โรงเรียนบ้านสีเสียดบำรุง",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 59,
+    "id": 63,
     "id_card": "1539901126081",
     "prefix": "นาย",
     "firstname": "ธิติวุฒิ",
@@ -1175,12 +1255,12 @@
     "school_standardized": "โรงเรียนเจริญวิทยา",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 60,
+    "id": 64,
     "id_card": "1104100063668",
     "prefix": "นางสาว",
     "firstname": "ปุณิกา",
@@ -1195,12 +1275,12 @@
     "school_standardized": "โรงเรียนเทศบาลท่าอิฐ",
     "phone_student": "0648429618",
     "phone_guardian": "0849888692",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 61,
+    "id": 65,
     "id_card": "1539901115896",
     "prefix": "นางสาว",
     "firstname": "พิยะนันท์",
@@ -1215,12 +1295,12 @@
     "school_standardized": "โรงเรียนหัวเฉียว",
     "phone_student": "0801413021",
     "phone_guardian": "0653048934",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 62,
+    "id": 66,
     "id_card": "1538400024781",
     "prefix": "นางสาว",
     "firstname": "ลลิตวรรณ",
@@ -1235,12 +1315,32 @@
     "school_standardized": "โรงเรียนทองแสนขันวิทยา",
     "phone_student": "0887682050",
     "phone_guardian": "0800011944",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 63,
+    "id": 67,
+    "id_card": "1539901091571",
+    "prefix": "นางสาว",
+    "firstname": "วรรณิศา",
+    "lastname": "ทองเคลื่อน",
+    "fullname": "วรรณิศา ทองเคลื่อน",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "การโรงแรม",
+    "major_detail": "การโรงแรม ระบบทวิภาคี (ปวช. / ปวส.)",
+    "gpa": 2.1,
+    "school_original": "ท่าปลา",
+    "school_standardized": "โรงเรียนท่าปลาประชาอุทิศ",
+    "phone_student": "0631372503",
+    "phone_guardian": "",
+    "source": "แบบแจ้ง70",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 68,
     "id_card": "1539901122396",
     "prefix": "นางสาว",
     "firstname": "วราลักษณ์",
@@ -1255,12 +1355,12 @@
     "school_standardized": "โรงเรียนองค์การบริหารส่วนจังหวัดอุตรดิตถ์",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 64,
+    "id": 69,
     "id_card": "1539901122957",
     "prefix": "นาย",
     "firstname": "ศดานันท์",
@@ -1275,12 +1375,12 @@
     "school_standardized": "โรงเรียนพนมมาศพิทยากร",
     "phone_student": "0989187472",
     "phone_guardian": "0924511491",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 65,
+    "id": 70,
     "id_card": "1539901135943",
     "prefix": "นางสาว",
     "firstname": "ศิริลักษณ์",
@@ -1300,7 +1400,7 @@
     "anomaly_detail": ""
   },
   {
-    "id": 66,
+    "id": 71,
     "id_card": "1102004316869",
     "prefix": "นางสาว",
     "firstname": "อภิภาวดี",
@@ -1315,12 +1415,12 @@
     "school_standardized": "โรงเรียนน้ำพร้าสามัคคี",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 67,
+    "id": 72,
     "id_card": "1539901144101",
     "prefix": "นางสาว",
     "firstname": "อริสรา",
@@ -1335,12 +1435,12 @@
     "school_standardized": "โรงเรียนสหคริสเตียน",
     "phone_student": "0625897028",
     "phone_guardian": "0649505701",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": true,
-    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ระบบคัดเลือกข้อมูลที่ส่งครั้งล่าสุดเมื่อ 21/11/2026, 19:04:56)"
+    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ยึดข้อมูลล่าสุดเมื่อ 21/11/2026, 19:04:56)"
   },
   {
-    "id": 68,
+    "id": 73,
     "id_card": "1539901118194",
     "prefix": "นางสาว",
     "firstname": "เก็จแก้ว",
@@ -1355,12 +1455,12 @@
     "school_standardized": "โรงเรียนพิชัย",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 69,
+    "id": 74,
     "id_card": "1539901114989",
     "prefix": "นางสาว",
     "firstname": "ชนิดาภา",
@@ -1375,12 +1475,12 @@
     "school_standardized": "โรงเรียนอุตรดิตถ์ดรุณี",
     "phone_student": "0990097595",
     "phone_guardian": "0815266089",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 70,
+    "id": 75,
     "id_card": "1539901108245",
     "prefix": "นางสาว",
     "firstname": "บุณยพร",
@@ -1395,12 +1495,12 @@
     "school_standardized": "ศูนย์ส่งเสริมการเรียนรู้ระดับอำเภอเมืองอุตรดิตถ์ (สกร.อุตรดิตถ์)",
     "phone_student": "0654303168",
     "phone_guardian": "0983827251",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 71,
+    "id": 76,
     "id_card": "1539901137270",
     "prefix": "นางสาว",
     "firstname": "วรรณมณี",
@@ -1415,12 +1515,12 @@
     "school_standardized": "โรงเรียนบ้านสีเสียดบำรุง",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 72,
+    "id": 77,
     "id_card": "1648900142651",
     "prefix": "นางสาว",
     "firstname": "ศศิประภา",
@@ -1435,12 +1535,32 @@
     "school_standardized": "โรงเรียนอุตรดิตถ์",
     "phone_student": "0952294053",
     "phone_guardian": "0882752019",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 73,
+    "id": 78,
+    "id_card": "1200901567473",
+    "prefix": "นาย",
+    "firstname": "สุภรัตน์",
+    "lastname": "เวียงอินทร์",
+    "fullname": "สุภรัตน์ เวียงอินทร์",
+    "gender": "ชาย",
+    "level": "ปวช.",
+    "major": "ดิจิทัลกราฟิก",
+    "major_detail": "ดิจิทัลกราฟิก (ปวช. / ปวส.)",
+    "gpa": 2.38,
+    "school_original": "บ้านน้ำหมัน",
+    "school_standardized": "โรงเรียนบ้านน้ำหมัน",
+    "phone_student": "0800410927",
+    "phone_guardian": "0925489391",
+    "source": "แบบแจ้ง70",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 79,
     "id_card": "1539901113125",
     "prefix": "นางสาว",
     "firstname": "ณธิดา",
@@ -1455,12 +1575,12 @@
     "school_standardized": "โรงเรียนบ้านข่อยสูง",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 74,
+    "id": 80,
     "id_card": "1539901110827",
     "prefix": "นางสาว",
     "firstname": "ประภัสสร",
@@ -1475,12 +1595,12 @@
     "school_standardized": "โรงเรียนหัวเฉียว",
     "phone_student": "0983197063",
     "phone_guardian": "0929157897",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 75,
+    "id": 81,
     "id_card": "1539901107290",
     "prefix": "นาย",
     "firstname": "สงกรานต์",
@@ -1495,12 +1615,12 @@
     "school_standardized": "โรงเรียนบ้านดงคู่",
     "phone_student": "0882623350",
     "phone_guardian": "0882623350",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 76,
+    "id": 82,
     "id_card": "1538400024811",
     "prefix": "นาย",
     "firstname": "สมชาย",
@@ -1520,7 +1640,7 @@
     "anomaly_detail": ""
   },
   {
-    "id": 77,
+    "id": 83,
     "id_card": "1539901126073",
     "prefix": "นางสาว",
     "firstname": "กัลย์สุดา",
@@ -1540,9 +1660,9 @@
     "anomaly_detail": ""
   },
   {
-    "id": 78,
+    "id": 84,
     "id_card": "1539901152287",
-    "prefix": "นาวสาว",
+    "prefix": "นางสาว",
     "firstname": "จันทิมาพร",
     "lastname": "วันแดง",
     "fullname": "จันทิมาพร วันแดง",
@@ -1555,12 +1675,12 @@
     "school_standardized": "โรงเรียนทุ่งกะโล่วิทยา",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 79,
+    "id": 85,
     "id_card": "1489900706964",
     "prefix": "นางสาว",
     "firstname": "ชุติกาญจน์",
@@ -1575,12 +1695,12 @@
     "school_standardized": "โรงเรียนบ้านน้ำหมัน",
     "phone_student": "0958630391",
     "phone_guardian": "0832470656",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 80,
+    "id": 86,
     "id_card": "1539901113567",
     "prefix": "นางสาว",
     "firstname": "ฐานิตา",
@@ -1595,12 +1715,12 @@
     "school_standardized": "โรงเรียนเทศบาลวัดท้ายตลาด",
     "phone_student": "0838481873",
     "phone_guardian": "0825537176",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 81,
+    "id": 87,
     "id_card": "1539901128475",
     "prefix": "นาย",
     "firstname": "ณัฐพงษ์",
@@ -1615,12 +1735,12 @@
     "school_standardized": "โรงเรียนพิชัย",
     "phone_student": "0965025846",
     "phone_guardian": "0618307733",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 82,
+    "id": 88,
     "id_card": "1539901126375",
     "prefix": "นางสาว",
     "firstname": "ณัฐรดา",
@@ -1635,12 +1755,12 @@
     "school_standardized": "โรงเรียนพิชัย",
     "phone_student": "0802297244",
     "phone_guardian": "0949313054",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": true,
-    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ระบบคัดเลือกข้อมูลที่ส่งครั้งล่าสุดเมื่อ 31/10/2026, 11:31:35)"
+    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ยึดข้อมูลล่าสุดเมื่อ 31/10/2026, 11:31:35)"
   },
   {
-    "id": 83,
+    "id": 89,
     "id_card": "1539901111963",
     "prefix": "นางสาว",
     "firstname": "ตรีคูณ",
@@ -1655,12 +1775,12 @@
     "school_standardized": "โรงเรียนเจริญวิทยา",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 84,
+    "id": 90,
     "id_card": "1539901103847",
     "prefix": "นาย",
     "firstname": "นันทกร",
@@ -1675,12 +1795,12 @@
     "school_standardized": "โรงเรียนพิชัย",
     "phone_student": "0918564530",
     "phone_guardian": "0858718537",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 85,
+    "id": 91,
     "id_card": "1539300034697",
     "prefix": "นางสาว",
     "firstname": "น้ำมนต์",
@@ -1700,7 +1820,7 @@
     "anomaly_detail": ""
   },
   {
-    "id": 86,
+    "id": 92,
     "id_card": "1539901104860",
     "prefix": "นางสาว",
     "firstname": "บัณฑิตา",
@@ -1720,7 +1840,7 @@
     "anomaly_detail": ""
   },
   {
-    "id": 87,
+    "id": 93,
     "id_card": "1149500044461",
     "prefix": "นาย",
     "firstname": "บารมี",
@@ -1737,12 +1857,12 @@
     "phone_guardian": "0815411266",
     "source": "ทั้ง 2 ไฟล์",
     "has_anomaly": true,
-    "anomaly_detail": "เลขบัตรประชาชนในแบบฟอร์มไม่ครบ 13 หลัก (114950004441) ระบบยึดเลขสมบูรณ์จากไฟล์รวม"
+    "anomaly_detail": "เลขบัตรในแบบแจ้ง70 ไม่ครบ 13 หลัก (114950004441) ยึดเลขสมบูรณ์จากไฟล์รวม"
   },
   {
-    "id": 88,
+    "id": 94,
     "id_card": "1539901117236",
-    "prefix": "นาวสาว",
+    "prefix": "นางสาว",
     "firstname": "พรชนก",
     "lastname": "แสนห้อย",
     "fullname": "พรชนก แสนห้อย",
@@ -1755,12 +1875,12 @@
     "school_standardized": "โรงเรียนทุ่งกะโล่วิทยา",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 89,
+    "id": 95,
     "id_card": "1407700067397",
     "prefix": "นางสาว",
     "firstname": "พรนภา",
@@ -1775,12 +1895,12 @@
     "school_standardized": "โรงเรียนหัวเฉียว",
     "phone_student": "0970917198",
     "phone_guardian": "0647075249",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 90,
+    "id": 96,
     "id_card": "1103704645726",
     "prefix": "นางสาว",
     "firstname": "พาฝัน",
@@ -1795,12 +1915,12 @@
     "school_standardized": "โรงเรียนบ้านน้ำหมัน",
     "phone_student": "0616839256",
     "phone_guardian": "0861122562",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 91,
+    "id": 97,
     "id_card": "1539901142834",
     "prefix": "นางสาว",
     "firstname": "พิมพ์ชนก",
@@ -1815,12 +1935,12 @@
     "school_standardized": "โรงเรียนเจริญวิทยา",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 92,
+    "id": 98,
     "id_card": "1209702718534",
     "prefix": "นางสาว",
     "firstname": "ภัทราพร",
@@ -1835,14 +1955,14 @@
     "school_standardized": "โรงเรียนบ้านน้ำหมัน",
     "phone_student": "0926906870",
     "phone_guardian": "0801170805",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 93,
+    "id": 99,
     "id_card": "1539901132227",
-    "prefix": "นาวสาว",
+    "prefix": "นางสาว",
     "firstname": "ภัทรินทร์",
     "lastname": "บุญแป้น",
     "fullname": "ภัทรินทร์ บุญแป้น",
@@ -1855,12 +1975,32 @@
     "school_standardized": "โรงเรียนทุ่งกะโล่วิทยา",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 94,
+    "id": 100,
+    "id_card": "1104301344397",
+    "prefix": "นางสาว",
+    "firstname": "มนรัตนา",
+    "lastname": "ปัญญาจันทร์",
+    "fullname": "มนรัตนา ปัญญาจันทร์",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "ธุรกิจค้าปลีก / การจัดการธุรกิจค้าปลีก",
+    "major_detail": "ธุรกิจค้าปลีก (ปวช.) / การจัดการธุรกิจค้าปลีก ระบบทวิภาคี (ปวส.)",
+    "gpa": 3.84,
+    "school_original": "บ้านห้วยไคร้",
+    "school_standardized": "โรงเรียนบ้านห้วยไคร้",
+    "phone_student": "0840211437",
+    "phone_guardian": "0965899532",
+    "source": "แบบแจ้ง70",
+    "has_anomaly": true,
+    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ยึดข้อมูลล่าสุดเมื่อ 4/12/2026, 15:07:56)"
+  },
+  {
+    "id": 101,
     "id_card": "1539901115128",
     "prefix": "นางสาว",
     "firstname": "วชิราภรณ์",
@@ -1875,12 +2015,12 @@
     "school_standardized": "โรงเรียนพิชัย",
     "phone_student": "0655681945",
     "phone_guardian": "0931941409",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": true,
-    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ระบบคัดเลือกข้อมูลที่ส่งครั้งล่าสุดเมื่อ 31/10/2026, 11:29:53)"
+    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ยึดข้อมูลล่าสุดเมื่อ 31/10/2026, 11:29:53)"
   },
   {
-    "id": 95,
+    "id": 102,
     "id_card": "1439600131770",
     "prefix": "นางสาว",
     "firstname": "วนัดชญา",
@@ -1895,12 +2035,12 @@
     "school_standardized": "โรงเรียนบ้านสีเสียดบำรุง",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 96,
+    "id": 103,
     "id_card": "1539901116213",
     "prefix": "นางสาว",
     "firstname": "วนิดา",
@@ -1920,7 +2060,7 @@
     "anomaly_detail": ""
   },
   {
-    "id": 97,
+    "id": 104,
     "id_card": "1539901109128",
     "prefix": "เด็กหญิง",
     "firstname": "วิไลลักษณ์",
@@ -1935,12 +2075,12 @@
     "school_standardized": "โรงเรียนบ้านโคนพิทยา",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 98,
+    "id": 105,
     "id_card": "1539901131590",
     "prefix": "นาย",
     "firstname": "วุฒิภัทร",
@@ -1955,12 +2095,12 @@
     "school_standardized": "โรงเรียนพิชัย",
     "phone_student": "0612879768",
     "phone_guardian": "0640315323",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 99,
+    "id": 106,
     "id_card": "1149500044452",
     "prefix": "นาย",
     "firstname": "ศักดา",
@@ -1980,7 +2120,7 @@
     "anomaly_detail": ""
   },
   {
-    "id": 100,
+    "id": 107,
     "id_card": "1539300034409",
     "prefix": "นางสาว",
     "firstname": "ศิรินภา",
@@ -1995,12 +2135,12 @@
     "school_standardized": "โรงเรียนบ้านสีเสียดบำรุง",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 101,
+    "id": 108,
     "id_card": "1539300034077",
     "prefix": "นางสาว",
     "firstname": "ศิริรัตน์",
@@ -2015,12 +2155,12 @@
     "school_standardized": "โรงเรียนบ้านน้ำหมัน",
     "phone_student": "0878400596",
     "phone_guardian": "0878400596",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 102,
+    "id": 109,
     "id_card": "1539901122965",
     "prefix": "นางสาว",
     "firstname": "สุณิชา",
@@ -2035,12 +2175,12 @@
     "school_standardized": "โรงเรียนพิชัย",
     "phone_student": "0814862338",
     "phone_guardian": "0660911172",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 103,
+    "id": 110,
     "id_card": "1100704280865",
     "prefix": "นางสาว",
     "firstname": "หทัยชนก",
@@ -2055,12 +2195,12 @@
     "school_standardized": "โรงเรียนพิชัย",
     "phone_student": "0972408104",
     "phone_guardian": "0925278273",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": true,
-    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ระบบคัดเลือกข้อมูลที่ส่งครั้งล่าสุดเมื่อ 31/10/2026, 11:31:46)"
+    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ยึดข้อมูลล่าสุดเมื่อ 31/10/2026, 11:31:46)"
   },
   {
-    "id": 104,
+    "id": 111,
     "id_card": "1539300035120",
     "prefix": "นางสาว",
     "firstname": "อธิชาดา",
@@ -2080,7 +2220,7 @@
     "anomaly_detail": ""
   },
   {
-    "id": 105,
+    "id": 112,
     "id_card": "1739902569571",
     "prefix": "นางสาว",
     "firstname": "อรณพัฐ",
@@ -2095,12 +2235,12 @@
     "school_standardized": "โรงเรียนบ้านสีเสียดบำรุง",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 106,
+    "id": 113,
     "id_card": "1578000059235",
     "prefix": "นางสาว",
     "firstname": "เขมจิรา",
@@ -2120,7 +2260,7 @@
     "anomaly_detail": ""
   },
   {
-    "id": 107,
+    "id": 114,
     "id_card": "1539901121675",
     "prefix": "นางสาว",
     "firstname": "เบญชญาทิพย์",
@@ -2135,12 +2275,32 @@
     "school_standardized": "โรงเรียนลับแลศรีวิทยา",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 108,
+    "id": 115,
+    "id_card": "1539901112668",
+    "prefix": "นางสาว",
+    "firstname": "จรรยมณฑ์",
+    "lastname": "กองแก้ว",
+    "fullname": "จรรยมณฑ์ กองแก้ว",
+    "gender": "หญิง",
+    "level": "ปวช.",
+    "major": "วิจิตรศิลป์",
+    "major_detail": "วิจิตรศิลป์ (ปวช. / ปวส.)",
+    "gpa": 3.52,
+    "school_original": "บ้านห้วยไคร้",
+    "school_standardized": "โรงเรียนบ้านห้วยไคร้",
+    "phone_student": "0963575836",
+    "phone_guardian": "0926287976",
+    "source": "แบบแจ้ง70",
+    "has_anomaly": false,
+    "anomaly_detail": ""
+  },
+  {
+    "id": 116,
     "id_card": "1539901129234",
     "prefix": "นางสาว",
     "firstname": "พัสวี",
@@ -2160,7 +2320,7 @@
     "anomaly_detail": ""
   },
   {
-    "id": 109,
+    "id": 117,
     "id_card": "1539901110517",
     "prefix": "นางสาว",
     "firstname": "วาเศรษฐี",
@@ -2175,12 +2335,12 @@
     "school_standardized": "โรงเรียนอนุบาลท่าปลา (ชุมชนร่วมจิต)",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 110,
+    "id": 118,
     "id_card": "1539901089496",
     "prefix": "นาย",
     "firstname": "ศราวุฒิ",
@@ -2195,12 +2355,12 @@
     "school_standardized": "โรงเรียนเจริญวิทยา",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 111,
+    "id": 119,
     "id_card": "1539901130321",
     "prefix": "นางสาว",
     "firstname": "ศรินทิพย์",
@@ -2215,12 +2375,12 @@
     "school_standardized": "โรงเรียนเจริญวิทยา",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 112,
+    "id": 120,
     "id_card": "1539901133941",
     "prefix": "นางสาว",
     "firstname": "กฤษณา",
@@ -2235,12 +2395,12 @@
     "school_standardized": "โรงเรียนบ้านข่อยสูง",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 113,
+    "id": 121,
     "id_card": "1539901128114",
     "prefix": "นางสาว",
     "firstname": "ฐิติรัตน์",
@@ -2260,7 +2420,7 @@
     "anomaly_detail": ""
   },
   {
-    "id": 114,
+    "id": 122,
     "id_card": "1539901107991",
     "prefix": "นางสาว",
     "firstname": "ณิชนันทน์",
@@ -2275,12 +2435,12 @@
     "school_standardized": "โรงเรียนอุตรดิตถ์ดรุณี",
     "phone_student": "0614016798",
     "phone_guardian": "0655089163",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 115,
+    "id": 123,
     "id_card": "1539300034930",
     "prefix": "นาย",
     "firstname": "ธนพล",
@@ -2300,7 +2460,7 @@
     "anomaly_detail": ""
   },
   {
-    "id": 116,
+    "id": 124,
     "id_card": "1103400216787",
     "prefix": "นางสาว",
     "firstname": "ธิดารัตน์",
@@ -2315,12 +2475,12 @@
     "school_standardized": "โรงเรียนบ้านสีเสียดบำรุง",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 117,
+    "id": 125,
     "id_card": "1539901137792",
     "prefix": "นางสาว",
     "firstname": "ปภาวีธนภรณ์",
@@ -2335,12 +2495,12 @@
     "school_standardized": "โรงเรียนบ้านห้วยมุ่น",
     "phone_student": "0967617512",
     "phone_guardian": "0917490617",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 118,
+    "id": 126,
     "id_card": "1539901103243",
     "prefix": "นางสาว",
     "firstname": "ปรียาภัทร",
@@ -2355,12 +2515,12 @@
     "school_standardized": "โรงเรียนบ้านดงคู่",
     "phone_student": "0971279717",
     "phone_guardian": "0810383901",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 119,
+    "id": 127,
     "id_card": "1539901086101",
     "prefix": "นางสาว",
     "firstname": "พรทิพา",
@@ -2375,12 +2535,12 @@
     "school_standardized": "โรงเรียนชุมชนเมืองปากฝาง",
     "phone_student": "0957182311",
     "phone_guardian": "0647408268",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 120,
+    "id": 128,
     "id_card": "1539901131328",
     "prefix": "นางสาว",
     "firstname": "พิชญธิดา",
@@ -2395,12 +2555,12 @@
     "school_standardized": "โรงเรียนบ้านข่อยสูง",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 121,
+    "id": 129,
     "id_card": "1103300292295",
     "prefix": "นางสาว",
     "firstname": "พิชญา",
@@ -2415,12 +2575,12 @@
     "school_standardized": "โรงเรียนเมืองเชลียง",
     "phone_student": "0812521174",
     "phone_guardian": "0635962256",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 122,
+    "id": 130,
     "id_card": "1649000043398",
     "prefix": "นาย",
     "firstname": "ภควัต",
@@ -2435,12 +2595,12 @@
     "school_standardized": "โรงเรียนบ้านดงคู่",
     "phone_student": "0931702996",
     "phone_guardian": "0935173005",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 123,
+    "id": 131,
     "id_card": "1539901100392",
     "prefix": "นาย",
     "firstname": "วชิรศรณ์",
@@ -2455,12 +2615,12 @@
     "school_standardized": "โรงเรียนชุมชนบ้านวังหิน",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 124,
+    "id": 132,
     "id_card": "1539901126162",
     "prefix": "นางสาว",
     "firstname": "วรรณกานต์",
@@ -2475,12 +2635,12 @@
     "school_standardized": "โรงเรียนพิชัย",
     "phone_student": "0840191464",
     "phone_guardian": "0972719212",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 125,
+    "id": 133,
     "id_card": "1539901111718",
     "prefix": "นางสาว",
     "firstname": "ศศิกาณต์",
@@ -2500,7 +2660,7 @@
     "anomaly_detail": ""
   },
   {
-    "id": 126,
+    "id": 134,
     "id_card": "1539901147399",
     "prefix": "นางสาว",
     "firstname": "สุมัชญา",
@@ -2515,12 +2675,12 @@
     "school_standardized": "โรงเรียนพิชัย",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 127,
+    "id": 135,
     "id_card": "1539901135986",
     "prefix": "นางสาว",
     "firstname": "อภิญญา",
@@ -2535,12 +2695,12 @@
     "school_standardized": "โรงเรียนชุมชนบ้านวังหิน",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 128,
+    "id": 136,
     "id_card": "1118700209446",
     "prefix": "นาย",
     "firstname": "อภิสิทธิ์",
@@ -2560,7 +2720,7 @@
     "anomaly_detail": ""
   },
   {
-    "id": 129,
+    "id": 137,
     "id_card": "1539901121136",
     "prefix": "นางสาว",
     "firstname": "อรภา",
@@ -2575,12 +2735,12 @@
     "school_standardized": "โรงเรียนบ้านดงคู่",
     "phone_student": "0621847582",
     "phone_guardian": "0621847582",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 130,
+    "id": 138,
     "id_card": "1539300034352",
     "prefix": "นางสาว",
     "firstname": "กัญญาณัฐ",
@@ -2595,12 +2755,12 @@
     "school_standardized": "โรงเรียนน้ำพร้าสามัคคี",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 131,
+    "id": 139,
     "id_card": "1539901125638",
     "prefix": "นางสาว",
     "firstname": "กัญญารัตน์",
@@ -2620,7 +2780,7 @@
     "anomaly_detail": ""
   },
   {
-    "id": 132,
+    "id": 140,
     "id_card": "1539300034271",
     "prefix": "นาย",
     "firstname": "กันต์ยาวิชญ์",
@@ -2640,7 +2800,7 @@
     "anomaly_detail": ""
   },
   {
-    "id": 133,
+    "id": 141,
     "id_card": "1110301535415",
     "prefix": "นาย",
     "firstname": "ธนวิบูลย์",
@@ -2655,12 +2815,12 @@
     "school_standardized": "โรงเรียนบ้านสีเสียดบำรุง",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 134,
+    "id": 142,
     "id_card": "1103704685574",
     "prefix": "นาย",
     "firstname": "ธนากร",
@@ -2675,12 +2835,12 @@
     "school_standardized": "โรงเรียนนิคมสร้างตนเองลำน้ำน่านสงเคราะห์ 1",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 135,
+    "id": 143,
     "id_card": "1159900549837",
     "prefix": "นางสาว",
     "firstname": "ปวินธิดา",
@@ -2695,12 +2855,12 @@
     "school_standardized": "โรงเรียนอุตรดิตถ์ดรุณี",
     "phone_student": "0985627240",
     "phone_guardian": "0871152640",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 136,
+    "id": 144,
     "id_card": "1659100024115",
     "prefix": "เด็กหญิง",
     "firstname": "พัชรพร",
@@ -2715,12 +2875,12 @@
     "school_standardized": "โรงเรียนบ้านโคนพิทยา",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 137,
+    "id": 145,
     "id_card": "1539901113796",
     "prefix": "นาย",
     "firstname": "ฤทธิชัย",
@@ -2735,12 +2895,12 @@
     "school_standardized": "โรงเรียนนิคมสร้างตนเองลำน้ำน่านสงเคราะห์ 1",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 138,
+    "id": 146,
     "id_card": "1539901132499",
     "prefix": "นางสาว",
     "firstname": "วชิรญาณ์",
@@ -2760,7 +2920,7 @@
     "anomaly_detail": ""
   },
   {
-    "id": 139,
+    "id": 147,
     "id_card": "1539901138250",
     "prefix": "นาย",
     "firstname": "วีรวัฒน์",
@@ -2775,12 +2935,12 @@
     "school_standardized": "โรงเรียนเทศบาลวัดท้ายตลาด",
     "phone_student": "0966801788",
     "phone_guardian": "0982619281",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 140,
+    "id": 148,
     "id_card": "1539901142982",
     "prefix": "นางสาว",
     "firstname": "สิริประภาภรณ์",
@@ -2795,12 +2955,12 @@
     "school_standardized": "โรงเรียนหัวเฉียว",
     "phone_student": "0864847798",
     "phone_guardian": "0980062492",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 141,
+    "id": 149,
     "id_card": "1200901653957",
     "prefix": "นางสาว",
     "firstname": "สุภัสธารา",
@@ -2815,12 +2975,12 @@
     "school_standardized": "โรงเรียนพิชัย",
     "phone_student": "0946404884",
     "phone_guardian": "0897035454",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 142,
+    "id": 150,
     "id_card": "1639800450567",
     "prefix": "นางสาว",
     "firstname": "กัญญาวีร์",
@@ -2835,12 +2995,12 @@
     "school_standardized": "โรงเรียนองค์การบริหารส่วนจังหวัดอุตรดิตถ์",
     "phone_student": "0858812760",
     "phone_guardian": "0644251937",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 143,
+    "id": 151,
     "id_card": "1539300034379",
     "prefix": "นาย",
     "firstname": "จินตพงศ์",
@@ -2855,12 +3015,12 @@
     "school_standardized": "โรงเรียนบ้านน้ำหมัน",
     "phone_student": "0926905304",
     "phone_guardian": "0818386589",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 144,
+    "id": 152,
     "id_card": "1539901118607",
     "prefix": "นางสาว",
     "firstname": "น.สสิรินทรา",
@@ -2875,12 +3035,12 @@
     "school_standardized": "โรงเรียนหัวเฉียว",
     "phone_student": "0620162071",
     "phone_guardian": "0654833419",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 145,
+    "id": 153,
     "id_card": "1539901123074",
     "prefix": "นางสาว",
     "firstname": "มาริสา",
@@ -2895,12 +3055,12 @@
     "school_standardized": "โรงเรียนไทยรัฐวิทยา ๕",
     "phone_student": "0807531236",
     "phone_guardian": "0929158518",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": true,
-    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ระบบคัดเลือกข้อมูลที่ส่งครั้งล่าสุดเมื่อ 3/12/2026, 13:54:31)"
+    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ยึดข้อมูลล่าสุดเมื่อ 3/12/2026, 13:54:31)"
   },
   {
-    "id": 146,
+    "id": 154,
     "id_card": "1539901130208",
     "prefix": "นางสาว",
     "firstname": "สุภัสตรา",
@@ -2915,12 +3075,12 @@
     "school_standardized": "โรงเรียนหัวเฉียว",
     "phone_student": "0840821663",
     "phone_guardian": "0840821663",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 147,
+    "id": 155,
     "id_card": "1539901108563",
     "prefix": "นางสาว",
     "firstname": "เนตรนภิส",
@@ -2935,33 +3095,33 @@
     "school_standardized": "โรงเรียนหัวเฉียว",
     "phone_student": "0926320201",
     "phone_guardian": "0800740669",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 148,
-    "id_card": "1539901014291",
+    "id": 156,
+    "id_card": "1649000033562",
     "prefix": "นางสาว",
-    "firstname": "กัญญ์รวรากร",
+    "firstname": "กัญญ์วรากร",
     "lastname": "ท่าน้ำ",
-    "fullname": "กัญญ์รวรากร ท่าน้ำ",
+    "fullname": "กัญญ์วรากร ท่าน้ำ",
     "gender": "หญิง",
     "level": "ปวส.",
     "major": "การจัดการดูแลผู้สูงอายุ",
-    "major_detail": "การจัดการดูแลผู้สูงอายุ ระบบทวิภาคี (ปวส.)",
+    "major_detail": "ปวส. การจัดการดูแลผู้สูงอายุ ระบบทวิภาคี (จบ ปวช. ทุกสาขา / ม.6)",
     "gpa": 3.14,
     "school_original": "เมืองด้งวิทยา",
     "school_standardized": "โรงเรียนเมืองด้งวิทยา",
     "phone_student": "0987298087",
     "phone_guardian": "0808483604",
-    "source": "แบบแจ้งความประสงค์ฯ",
-    "has_anomaly": false,
-    "anomaly_detail": ""
+    "source": "ทั้ง 2 ไฟล์",
+    "has_anomaly": true,
+    "anomaly_detail": "เลขบัตรไม่ตรงกันระหว่าง 2 ไฟล์ (รวมไฟล์: 1649000033562 / แบบแจ้ง70: 1539901014291) ยึดตามไฟล์รวม"
   },
   {
-    "id": 149,
-    "id_card": "1539901031731",
+    "id": 157,
+    "id_card": "1549100039075",
     "prefix": "นางสาว",
     "firstname": "จิราภัทร",
     "lastname": "ทองนัน",
@@ -2969,18 +3129,18 @@
     "gender": "หญิง",
     "level": "ปวส.",
     "major": "การจัดการดูแลผู้สูงอายุ",
-    "major_detail": "การจัดการดูแลผู้สูงอายุ ระบบทวิภาคี (ปวส.)",
+    "major_detail": "ปวส. การจัดการดูแลผู้สูงอายุ ระบบทวิภาคี (จบ ปวช. ทุกสาขา / ม.6)",
     "gpa": 3.14,
     "school_original": "เมืองด้งวิทยา",
     "school_standardized": "โรงเรียนเมืองด้งวิทยา",
     "phone_student": "0612816279",
     "phone_guardian": "0889805339",
-    "source": "แบบแจ้งความประสงค์ฯ",
-    "has_anomaly": false,
-    "anomaly_detail": ""
+    "source": "ทั้ง 2 ไฟล์",
+    "has_anomaly": true,
+    "anomaly_detail": "เลขบัตรไม่ตรงกันระหว่าง 2 ไฟล์ (รวมไฟล์: 1549100039075 / แบบแจ้ง70: 1539901031731) ยึดตามไฟล์รวม"
   },
   {
-    "id": 150,
+    "id": 158,
     "id_card": "1539300029375",
     "prefix": "นางสาว",
     "firstname": "ชนม์นิภา",
@@ -2995,32 +3155,32 @@
     "school_standardized": "วิทยาลัยอาชีวศึกษาอุตรดิตถ์",
     "phone_student": "0830420464",
     "phone_guardian": "0800382782",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 151,
-    "id_card": "1200901530138",
+    "id": 159,
+    "id_card": "1648900101679",
     "prefix": "นางสาว",
-    "firstname": "วรวรรณ",
-    "lastname": "เเก้วน้อย",
-    "fullname": "วรวรรณ เเก้วน้อย",
+    "firstname": "รัตนกร",
+    "lastname": "แก้วหลวง",
+    "fullname": "รัตนกร แก้วหลวง",
     "gender": "หญิง",
     "level": "ปวส.",
     "major": "การจัดการดูแลผู้สูงอายุ",
-    "major_detail": "การจัดการดูแลผู้สูงอายุ ระบบทวิภาคี (ปวส.)",
-    "gpa": 3.23,
-    "school_original": "ดาราพิทยาคม",
-    "school_standardized": "โรงเรียนดาราพิทยาคม",
-    "phone_student": "0952058768",
-    "phone_guardian": "",
-    "source": "แบบแจ้งความประสงค์ฯ",
-    "has_anomaly": false,
-    "anomaly_detail": ""
+    "major_detail": "ปวส. การจัดการดูแลผู้สูงอายุ ระบบทวิภาคี (จบ ปวช. ทุกสาขา / ม.6)",
+    "gpa": 2.72,
+    "school_original": "เมืองด้งวิทยา",
+    "school_standardized": "โรงเรียนเมืองด้งวิทยา",
+    "phone_student": "0612277765",
+    "phone_guardian": "0931469418",
+    "source": "ทั้ง 2 ไฟล์",
+    "has_anomaly": true,
+    "anomaly_detail": "เลขบัตรไม่ตรงกันระหว่าง 2 ไฟล์ (รวมไฟล์: 1648900101679 / แบบแจ้ง70: 1648900110864) ยึดตามไฟล์รวม"
   },
   {
-    "id": 152,
+    "id": 160,
     "id_card": "1489900567123",
     "prefix": "นางสาว",
     "firstname": "กรชวัล",
@@ -3035,12 +3195,12 @@
     "school_standardized": "โรงเรียนไชยบุรีวิทยาคม",
     "phone_student": "0642947871",
     "phone_guardian": "0623012519",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 153,
+    "id": 161,
     "id_card": "1739902375571",
     "prefix": "นางสาว",
     "firstname": "ธันย์ชนก",
@@ -3055,12 +3215,12 @@
     "school_standardized": "โรงเรียนพิชัย",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 154,
+    "id": 162,
     "id_card": "1118600039794",
     "prefix": "นางสาว",
     "firstname": "พิชชาภา",
@@ -3075,12 +3235,12 @@
     "school_standardized": "โรงเรียนน้ำปาดชนูปถัมภ์",
     "phone_student": "0951954021",
     "phone_guardian": "0616399678",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 155,
+    "id": 163,
     "id_card": "1539900992605",
     "prefix": "นางสาว",
     "firstname": "ภัชรา",
@@ -3095,12 +3255,12 @@
     "school_standardized": "โรงเรียนน้ำปาดชนูปถัมภ์",
     "phone_student": "0839393689",
     "phone_guardian": "0933154282",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 156,
+    "id": 164,
     "id_card": "1539900922984",
     "prefix": "นางสาว",
     "firstname": "ณัฐชญา",
@@ -3115,12 +3275,12 @@
     "school_standardized": "ศูนย์ส่งเสริมการเรียนรู้ระดับอำเภอเมืองอุตรดิตถ์ (สกร.อุตรดิตถ์)",
     "phone_student": "0924511649",
     "phone_guardian": "0924511649",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": true,
-    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ระบบคัดเลือกข้อมูลที่ส่งครั้งล่าสุดเมื่อ 23/11/2026, 15:28:27)"
+    "anomaly_detail": "ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ยึดข้อมูลล่าสุดเมื่อ 23/11/2026, 15:28:27)"
   },
   {
-    "id": 157,
+    "id": 165,
     "id_card": "",
     "prefix": "นางสาว",
     "firstname": "นันทนา",
@@ -3135,12 +3295,12 @@
     "school_standardized": "โรงเรียนน้ำปาดชนูปถัมภ์",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": true,
     "anomaly_detail": "ไม่ระบุเลขประจำตัวประชาชน (ต้นสังกัดไม่กรอกมา)"
   },
   {
-    "id": 158,
+    "id": 166,
     "id_card": "1539300029758",
     "prefix": "นางสาว",
     "firstname": "ปริญญา",
@@ -3155,12 +3315,12 @@
     "school_standardized": "วิทยาลัยอาชีวศึกษาอุตรดิตถ์",
     "phone_student": "0963500282",
     "phone_guardian": "0810460787",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 159,
+    "id": 167,
     "id_card": "1309903638758",
     "prefix": "นางสาว",
     "firstname": "รัตนาพร",
@@ -3175,12 +3335,12 @@
     "school_standardized": "โรงเรียนทองแสนขันวิทยา",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 160,
+    "id": 168,
     "id_card": "1104400055318",
     "prefix": "นางสาว",
     "firstname": "รุ่งทิวา",
@@ -3195,12 +3355,12 @@
     "school_standardized": "โรงเรียนแสนตอวิทยา",
     "phone_student": "0838183299",
     "phone_guardian": "0939586595",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 161,
+    "id": 169,
     "id_card": "1649000034011",
     "prefix": "นางสาว",
     "firstname": "ลภาภัทร",
@@ -3215,12 +3375,12 @@
     "school_standardized": "โรงเรียนทุ่งเสลี่ยมชนูปถัมภ์",
     "phone_student": "0638417529",
     "phone_guardian": "0820918022",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 162,
+    "id": 170,
     "id_card": "1719900752432",
     "prefix": "นางสาว",
     "firstname": "สุกัญญา",
@@ -3235,12 +3395,12 @@
     "school_standardized": "โรงเรียนบ้านโคนพิทยา",
     "phone_student": "0653802108",
     "phone_guardian": "0929517102",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 163,
+    "id": 171,
     "id_card": "1101100293369",
     "prefix": "นางสาว",
     "firstname": "ขวัญทิพย์",
@@ -3255,12 +3415,12 @@
     "school_standardized": "วิทยาลัยเทคนิคตราด",
     "phone_student": "0954604214",
     "phone_guardian": "0831130414",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 164,
+    "id": 172,
     "id_card": "1539900816203",
     "prefix": "นางสาว",
     "firstname": "กัญญพัชร",
@@ -3275,12 +3435,12 @@
     "school_standardized": "โรงเรียนองค์การบริหารส่วนจังหวัดอุตรดิตถ์",
     "phone_student": "0965344823",
     "phone_guardian": "0638349095",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 165,
+    "id": 173,
     "id_card": "1539901016677",
     "prefix": "นางสาว",
     "firstname": "ทิพย์ผกาวรรณ",
@@ -3300,7 +3460,7 @@
     "anomaly_detail": ""
   },
   {
-    "id": 166,
+    "id": 174,
     "id_card": "1539901029302",
     "prefix": "นางสาว",
     "firstname": "ทิพย์เกสร",
@@ -3315,12 +3475,12 @@
     "school_standardized": "โรงเรียนทองแสนขันวิทยา",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 167,
+    "id": 175,
     "id_card": "1539100013190",
     "prefix": "นาย",
     "firstname": "ธนศิลป์",
@@ -3337,10 +3497,10 @@
     "phone_guardian": "0656457249",
     "source": "ทั้ง 2 ไฟล์",
     "has_anomaly": true,
-    "anomaly_detail": "ในไฟล์รวมไม่ระบุเลขบัตร (กู้คืนเลข 13 หลักจากแบบฟอร์ม: 1539100013190)"
+    "anomaly_detail": "ไฟล์รวมไม่ระบุเลขบัตร (กู้คืน 13 หลักจากแบบแจ้ง70: 1539100013190)"
   },
   {
-    "id": 168,
+    "id": 176,
     "id_card": "1530701162701",
     "prefix": "นางสาว",
     "firstname": "ธัญญพร",
@@ -3355,12 +3515,12 @@
     "school_standardized": "โรงเรียนพิชัย",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 169,
+    "id": 177,
     "id_card": "1749901216941",
     "prefix": "นางสาว",
     "firstname": "นวพร",
@@ -3375,12 +3535,12 @@
     "school_standardized": "โรงเรียนพิชัย",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 170,
+    "id": 178,
     "id_card": "1729900802235",
     "prefix": "นางสาว",
     "firstname": "วนิดา",
@@ -3400,7 +3560,7 @@
     "anomaly_detail": ""
   },
   {
-    "id": 171,
+    "id": 179,
     "id_card": "1539900925088",
     "prefix": "นางสาว",
     "firstname": "วัฒนวดี",
@@ -3415,12 +3575,12 @@
     "school_standardized": "วิทยาลัยอาชีวศึกษาอุตรดิตถ์",
     "phone_student": "0989586179",
     "phone_guardian": "0820257738",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 172,
+    "id": 180,
     "id_card": "1640701242101",
     "prefix": "นางสาว",
     "firstname": "วิชญาพร",
@@ -3435,12 +3595,12 @@
     "school_standardized": "โรงเรียนสวรรค์อนันต์วิทยา",
     "phone_student": "0640042219",
     "phone_guardian": "0896342588",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 173,
+    "id": 181,
     "id_card": "1539901040047",
     "prefix": "นางสาว",
     "firstname": "ศุภักษร",
@@ -3455,12 +3615,12 @@
     "school_standardized": "โรงเรียนทองแสนขันวิทยา",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 174,
+    "id": 182,
     "id_card": "",
     "prefix": "นางสาว",
     "firstname": "อณัศยา",
@@ -3475,12 +3635,12 @@
     "school_standardized": "โรงเรียนน้ำปาดชนูปถัมภ์",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": true,
     "anomaly_detail": "ไม่ระบุเลขประจำตัวประชาชน (ต้นสังกัดไม่กรอกมา)"
   },
   {
-    "id": 175,
+    "id": 183,
     "id_card": "1539901024238",
     "prefix": "นางสาว",
     "firstname": "อภิชญา",
@@ -3495,12 +3655,12 @@
     "school_standardized": "โรงเรียนทองแสนขันวิทยา",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 176,
+    "id": 184,
     "id_card": "1479300097223",
     "prefix": "นางสาว",
     "firstname": "ชาลินี",
@@ -3515,12 +3675,12 @@
     "school_standardized": "โรงเรียนน้ำปาดชนูปถัมภ์",
     "phone_student": "0877306968",
     "phone_guardian": "0877365737",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 177,
+    "id": 185,
     "id_card": "1539100013106",
     "prefix": "นางสาว",
     "firstname": "สุทัตตา",
@@ -3535,12 +3695,12 @@
     "school_standardized": "โรงเรียนน้ำปาดชนูปถัมภ์",
     "phone_student": "0910752529",
     "phone_guardian": "0889129508",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 178,
+    "id": 186,
     "id_card": "1649000033562",
     "prefix": "นางสาว",
     "firstname": "สุพิชชา",
@@ -3549,18 +3709,18 @@
     "gender": "หญิง",
     "level": "ปวส.",
     "major": "การโรงแรม",
-    "major_detail": "การโรงแรม ระบบทวิภาคี  (จบ ปวช. ทุกสาขา / ม.6)",
+    "major_detail": "การโรงแรม ระบบทวิภาคี (จบ ปวช. ทุกสาขา / ม.6)",
     "gpa": 2.62,
     "school_original": "เมืองเชลียง",
     "school_standardized": "โรงเรียนเมืองเชลียง",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 179,
+    "id": 187,
     "id_card": "1279800260222",
     "prefix": "นางสาว",
     "firstname": "ชนิสรา",
@@ -3575,12 +3735,12 @@
     "school_standardized": "โรงเรียนอรัญประเทศ",
     "phone_student": "0980214811",
     "phone_guardian": "0613822258",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 180,
+    "id": 188,
     "id_card": "1539900877717",
     "prefix": "นาย",
     "firstname": "ณัชชานน",
@@ -3595,12 +3755,12 @@
     "school_standardized": "วิทยาลัยเทคนิคอุตรดิตถ์",
     "phone_student": "0649366244",
     "phone_guardian": "0649366299",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 181,
+    "id": 189,
     "id_card": "1539901031641",
     "prefix": "นางสาว",
     "firstname": "ธันย์ชนก",
@@ -3615,12 +3775,12 @@
     "school_standardized": "วิทยาลัยอาชีวศึกษาอุตรดิตถ์",
     "phone_student": "0632420542",
     "phone_guardian": "0933041056",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 182,
+    "id": 190,
     "id_card": "1250101708391",
     "prefix": "นางสาว",
     "firstname": "ปิยะธิดา",
@@ -3635,12 +3795,12 @@
     "school_standardized": "โรงเรียนอุตรดิตถ์ดรุณี",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 183,
+    "id": 191,
     "id_card": "1539900965217",
     "prefix": "นางสาว",
     "firstname": "อภิญญา",
@@ -3655,12 +3815,12 @@
     "school_standardized": "โรงเรียนอุตรดิตถ์ดรุณี",
     "phone_student": "0634858655",
     "phone_guardian": "0875269441",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 184,
+    "id": 192,
     "id_card": "1539901024866",
     "prefix": "นางสาว",
     "firstname": "ธนกมล",
@@ -3675,12 +3835,12 @@
     "school_standardized": "โรงเรียนลับแลศรีวิทยา",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 185,
+    "id": 193,
     "id_card": "1649000034399",
     "prefix": "นางสาว",
     "firstname": "พัชทิตา",
@@ -3695,12 +3855,12 @@
     "school_standardized": "โรงเรียนเมืองด้งวิทยา",
     "phone_student": "0832562100",
     "phone_guardian": "0959511344",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 186,
+    "id": 194,
     "id_card": "1730701030617",
     "prefix": "นางสาว",
     "firstname": "เนตรนภา",
@@ -3715,12 +3875,12 @@
     "school_standardized": "โรงเรียนเตรียมอุดมศึกษาน้อมเกล้า อุตรดิตถ์",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 187,
+    "id": 195,
     "id_card": "1539901137181",
     "prefix": "นางสาว",
     "firstname": "ปิยธิดา",
@@ -3735,12 +3895,12 @@
     "school_standardized": "โรงเรียนพิชัย",
     "phone_student": "0800817217",
     "phone_guardian": "0850940443",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 188,
+    "id": 196,
     "id_card": "1648900093439",
     "prefix": "นาย",
     "firstname": "ภาคิน",
@@ -3755,12 +3915,12 @@
     "school_standardized": "วิทยาลัยการอาชีพศรีสัชนาลัย",
     "phone_student": "0842930309",
     "phone_guardian": "0970768325",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 189,
+    "id": 197,
     "id_card": "1539900902657",
     "prefix": "นางสาว",
     "firstname": "วชิราภรณ์",
@@ -3775,12 +3935,12 @@
     "school_standardized": "วิทยาลัยอาชีวศึกษาอุตรดิตถ์",
     "phone_student": "0654362974",
     "phone_guardian": "0817865999",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 190,
+    "id": 198,
     "id_card": "1139400037314",
     "prefix": "นางสาว",
     "firstname": "ศิริวรรณ",
@@ -3795,12 +3955,12 @@
     "school_standardized": "โรงเรียนน้ำปาดชนูปถัมภ์",
     "phone_student": "0954731760",
     "phone_guardian": "0966658962",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 191,
+    "id": 199,
     "id_card": "1539901011900",
     "prefix": "นางสาว",
     "firstname": "สุนิษา",
@@ -3809,18 +3969,18 @@
     "gender": "หญิง",
     "level": "ปวส.",
     "major": "อาหารและโภชนาการ",
-    "major_detail": "ปวส. อาหารและโภชนาการ ระบบปกติ  (จบ ปวช. ทุกสาขา / ม.6)",
+    "major_detail": "ปวส. อาหารและโภชนาการ ระบบปกติ (จบ ปวช. ทุกสาขา / ม.6)",
     "gpa": 3.34,
     "school_original": "พิชัย",
     "school_standardized": "โรงเรียนพิชัย",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 192,
+    "id": 200,
     "id_card": "1549100038460",
     "prefix": "นาย",
     "firstname": "สุรเชษฐ์",
@@ -3835,12 +3995,12 @@
     "school_standardized": "วิทยาลัยอาชีวศึกษาแพร่",
     "phone_student": "0918657302",
     "phone_guardian": "0654467110",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 193,
+    "id": 201,
     "id_card": "1539901016821",
     "prefix": "นางสาว",
     "firstname": "กันยาพร",
@@ -3855,12 +4015,12 @@
     "school_standardized": "โรงเรียนอุตรดิตถ์",
     "phone_student": "0882857537",
     "phone_guardian": "0887590472",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 194,
+    "id": 202,
     "id_card": "1100704064232",
     "prefix": "นางสาว",
     "firstname": "ขวัญชุกานต์",
@@ -3875,12 +4035,12 @@
     "school_standardized": "โรงเรียนอุตรดิตถ์ดรุณี",
     "phone_student": "0813305085",
     "phone_guardian": "0997943235",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 195,
+    "id": 203,
     "id_card": "1539100013602",
     "prefix": "นางสาว",
     "firstname": "ชัชชุอร",
@@ -3895,12 +4055,12 @@
     "school_standardized": "วิทยาลัยเทคนิคอุตรดิตถ์",
     "phone_student": "093200741",
     "phone_guardian": "0844250949",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 196,
+    "id": 204,
     "id_card": "1539300029456",
     "prefix": "นาย",
     "firstname": "ฐิติพงษ์",
@@ -3915,12 +4075,12 @@
     "school_standardized": "โรงเรียนเตรียมอุดมศึกษาน้อมเกล้า อุตรดิตถ์",
     "phone_student": "0962562193",
     "phone_guardian": "0953375240",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 197,
+    "id": 205,
     "id_card": "1869900705379",
     "prefix": "นางสาว",
     "firstname": "ธิดารัตน์",
@@ -3935,12 +4095,12 @@
     "school_standardized": "โรงเรียนเตรียมอุดมศึกษาน้อมเกล้า อุตรดิตถ์",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 198,
+    "id": 206,
     "id_card": "1104500072087",
     "prefix": "นางสาว",
     "firstname": "ภารดี",
@@ -3955,12 +4115,12 @@
     "school_standardized": "โรงเรียนอุตรดิตถ์ดรุณี",
     "phone_student": "0882718683",
     "phone_guardian": "0809449734",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": true,
-    "anomaly_detail": "ส่งรอบล่าสุดเลขบัตรตกเหลือ 12 หลัก (กู้คืนเลข 13 หลักจากรอบแรก: 1104500072087); ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ระบบคัดเลือกข้อมูลที่ส่งครั้งล่าสุดเมื่อ 30/11/2026, 12:46:48)"
+    "anomaly_detail": "ส่งรอบล่าสุดเลขบัตรไม่ครบ 13 หลัก (กู้คืนจากรอบก่อนหน้า: 1104500072087); ส่งแบบฟอร์มซ้ำ 2 ครั้ง (ยึดข้อมูลล่าสุดเมื่อ 30/11/2026, 12:46:48)"
   },
   {
-    "id": 199,
+    "id": 207,
     "id_card": "1539901034497",
     "prefix": "นาย",
     "firstname": "ภูสิทธิ์",
@@ -3980,7 +4140,7 @@
     "anomaly_detail": ""
   },
   {
-    "id": 200,
+    "id": 208,
     "id_card": "1539901019421",
     "prefix": "นางสาว",
     "firstname": "วรวลัญช์",
@@ -3995,12 +4155,12 @@
     "school_standardized": "โรงเรียนอุตรดิตถ์ดรุณี",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 201,
+    "id": 209,
     "id_card": "1149901064322",
     "prefix": "นางสาว",
     "firstname": "ศศิภา",
@@ -4015,12 +4175,12 @@
     "school_standardized": "วิทยาลัยอาชีวศึกษาอุตรดิตถ์",
     "phone_student": "0927100381",
     "phone_guardian": "0834854156",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 202,
+    "id": 210,
     "id_card": "1539901039502",
     "prefix": "นางสาว",
     "firstname": "ศิริภรณ์",
@@ -4035,12 +4195,12 @@
     "school_standardized": "โรงเรียนอุตรดิตถ์ดรุณี",
     "phone_student": "",
     "phone_guardian": "",
-    "source": "00-รวม-file70",
+    "source": "รวมไฟล์702240",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 203,
+    "id": 211,
     "id_card": "1530800121299",
     "prefix": "นางสาว",
     "firstname": "ศิริวรรณ",
@@ -4055,12 +4215,12 @@
     "school_standardized": "วิทยาลัยอาชีวศึกษาอุตรดิตถ์",
     "phone_student": "0813204257",
     "phone_guardian": "0613105527",
-    "source": "แบบแจ้งความประสงค์ฯ",
+    "source": "แบบแจ้ง70",
     "has_anomaly": false,
     "anomaly_detail": ""
   },
   {
-    "id": 204,
+    "id": 212,
     "id_card": "1539901043135",
     "prefix": "นาย",
     "firstname": "เกษมศักดิ์",
